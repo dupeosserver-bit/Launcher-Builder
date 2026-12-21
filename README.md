@@ -1,155 +1,159 @@
 # Launcher Builder
 
-**Crea tu propio launcher de Minecraft (un `.exe` con tu nombre, tu logo y tus mods) sin programar.** Y para otros juegos: busca mods, ponlos en tu juego y comparte un `.exe` chico para que tus amigos queden igual que tú.
+**Create your own Minecraft launcher (an `.exe` with your name, your logo and your mods) without coding.** For other games: find mods, put them in your game and share a small `.exe` so your friends get exactly the same setup.
 
-> **English summary.** Launcher Builder is a Windows desktop app (Electron + React + TypeScript) for creating your own branded Minecraft launcher. You pick the loader (Vanilla, Forge, NeoForge or Fabric), the version, the mods from Modrinth or CurseForge, the RAM, and design the main menu. The result is a standalone `.exe` that installs and updates the modpack for your players. It also manages mods for about 30 other games (Nexus Mods, Thunderstore, CurseForge, Steam Workshop) and can build a small "share" `.exe` that installs your mods on a friend's PC — never the game itself. It connects with Mexicanland Launcher (Prism-based) and exports `.mrpack` and CurseForge `.zip` packs. API keys are **not** included: bring your own (see below). The UI is available in 8 languages.
+**Language:** **English** · [Español](README.es.md)
 
-![Inicio](docs/img/inicio.png)
+> The screenshots show the app in Spanish; the app is also available in English and 6 other languages.
 
-## ¿Qué es?
+![Home](docs/img/inicio.png)
 
-Launcher Builder es una app de Windows para dueños de servidores, creadores de modpacks y grupos de amigos:
+## What is it?
 
-- **Minecraft (Java):** armas un modpack y lo exportas como **tu propio launcher `.exe`**, con nombre, logo, fondo, música y un menú que tú diseñas. El jugador lo abre, inicia sesión con Microsoft y juega. Cuando publicas una versión nueva, el launcher se actualiza solo.
-- **Otros juegos:** buscas mods en sus páginas, los bajas, los pones en el juego con un clic y creas un **`.exe` para compartir** con tus amigos.
+Launcher Builder is a Windows desktop app (Electron + React + TypeScript) for server owners, modpack creators and groups of friends:
 
-## Juegos que soporta
+- **Minecraft (Java):** you build a modpack and export it as **your own launcher `.exe`**, with your name, logo, background, music and a main menu you design. Players open it, sign in with Microsoft and play. When you publish a new version, the launcher updates itself.
+- **Other games:** search mods on their sites, download them, install them into the game with one click and create a **share `.exe`** for your friends.
 
-| Juego | Qué hace | Fuentes de mods |
+## Supported games
+
+| Game | What it does | Mod sources |
 |---|---|---|
-| **Minecraft (Java)** | Launcher `.exe` completo | Modrinth, CurseForge |
-| **Minecraft Bedrock** | Bajar y abrir addons (.mcpack / .mcaddon) | CurseForge |
-| ARK: Survival Ascended, 7 Days to Die, Rust, Hogwarts Legacy, Skyrim, Fallout 4 | Mods + `.exe` para compartir | Nexus Mods |
-| R.E.P.O., TCG Card Shop Simulator, Valheim, Schedule I (BepInEx / MelonLoader) | Mods + `.exe` para compartir (el cargador se pone solo) | Thunderstore, Nexus Mods |
-| Terraria (tModLoader), Stardew Valley, RimWorld, Factorio, Project Zomboid, Cities: Skylines, Palworld, Satisfactory, The Sims 4, Garry's Mod, Space Engineers, Starbound, Don't Starve Together, Helldivers 2, Hytale | Mods + `.exe` para compartir | CurseForge, Nexus Mods, Steam Workshop o Thunderstore (según el juego) |
+| **Minecraft (Java)** | Full launcher `.exe` | Modrinth, CurseForge |
+| **Minecraft Bedrock** | Download and open add-ons (.mcpack / .mcaddon) | CurseForge |
+| ARK: Survival Ascended, 7 Days to Die, Rust, Hogwarts Legacy, Skyrim, Fallout 4 | Mods + share `.exe` | Nexus Mods |
+| R.E.P.O., TCG Card Shop Simulator, Valheim, Schedule I (BepInEx / MelonLoader) | Mods + share `.exe` (the mod loader is installed automatically) | Thunderstore, Nexus Mods |
+| Terraria (tModLoader), Stardew Valley, RimWorld, Factorio, Project Zomboid, Cities: Skylines, Palworld, Satisfactory, The Sims 4, Garry's Mod, Space Engineers, Starbound, Don't Starve Together, Helldivers 2, Hytale | Mods + share `.exe` | CurseForge, Nexus Mods, Steam Workshop or Thunderstore (depending on the game) |
 
-Puedes agregar más juegos desde **Más juegos → Agregar juego**.
+You can add more games from **More games → Add game**.
 
-![Más juegos](docs/img/mas-juegos.png)
+![More games](docs/img/mas-juegos.png)
 
-## Funciones
+## Features
 
-### Explorar mods y modpacks
-Busca en Modrinth, CurseForge, Nexus Mods y Thunderstore. Solo ves lo compatible con tu proyecto, y las dependencias que faltan se agregan solas.
+### Browse mods and modpacks
+Search Modrinth, CurseForge, Nexus Mods and Thunderstore. You only see what is compatible with your project, and missing dependencies are added automatically.
 
-| Minecraft | Otros juegos |
+| Minecraft | Other games |
 |---|---|
-| ![Explorar Minecraft](docs/img/explorar-minecraft.png) | ![Explorar otros juegos](docs/img/explorar-otros-juegos.png) |
+| ![Browse Minecraft](docs/img/explorar-minecraft.png) | ![Browse other games](docs/img/explorar-otros-juegos.png) |
 
-### Editor del launcher (Minecraft) en 12 pasos
-Datos y marca, estilo, diseño del menú (arrastras botones, textos e imágenes), software (Vanilla, Forge, NeoForge o Fabric), versión, mods, resource packs y shaders, configs de mods, configuración del juego, RAM, funciones del launcher y exportar.
+### 12-step launcher editor (Minecraft)
+Name and branding, style, menu design (drag buttons, text and images), software (Vanilla, Forge, NeoForge or Fabric), version, mods, resource packs and shaders, mod configs, game settings, RAM, launcher features and export.
 
-| Datos y marca | Diseño del menú |
+| Name and branding | Menu design |
 |---|---|
-| ![Datos y marca](docs/img/editor-datos-y-marca.png) | ![Diseño del menú](docs/img/editor-diseno-menu.png) |
+| ![Name and branding](docs/img/editor-datos-y-marca.png) | ![Menu design](docs/img/editor-diseno-menu.png) |
 
-| Software (loader) | Mods |
+| Software (mod loader) | Mods |
 |---|---|
 | ![Software](docs/img/editor-software.png) | ![Mods](docs/img/editor-mods.png) |
 
-| RAM según la PC | Exportar |
+| RAM based on the PC | Export |
 |---|---|
-| ![RAM](docs/img/editor-ram.png) | ![Exportar](docs/img/exportar.png) |
+| ![RAM](docs/img/editor-ram.png) | ![Export](docs/img/exportar.png) |
 
-Lo que recibe el jugador: un launcher con tu marca.
+What your players get: a launcher with your brand.
 
-![Launcher del jugador](docs/img/launcher-jugador.png)
+![Player launcher](docs/img/launcher-jugador.png)
 
 ### Modpacks
-- **Importar:** `.mrpack` (Modrinth) y `.zip` de CurseForge.
-- **Exportar:** tu launcher `.exe`, `.mrpack` (Prism Launcher, Modrinth App, ATLauncher, MultiMC) o `.zip` de CurseForge.
-- **Actualizaciones:** publicas una versión nueva en tu servidor o en GitHub y los launchers instalados se actualizan solos. El servidor de actualizaciones está en [`server/updates`](server/updates/INSTALAR.md).
+- **Import:** `.mrpack` (Modrinth) and CurseForge `.zip`.
+- **Export:** your launcher `.exe`, `.mrpack` (Prism Launcher, Modrinth App, ATLauncher, MultiMC) or CurseForge `.zip`.
+- **Updates:** publish a new version to your own server or to GitHub and installed launchers update themselves. The update server lives in [`server/updates`](server/updates/INSTALAR.md) (instructions in Spanish).
 
-### `.exe` para compartir mods (otros juegos)
-Crea un instalador chico con **tus mods y tus configs, nunca el juego**. Tu amigo lo abre, pulsa «Instalar mods» y su juego queda igual que el tuyo. «Quitar mods» deja el juego como estaba. El `.exe` no descarga ni ejecuta nada de internet, valida las rutas y no pide permisos de administrador.
+### Share `.exe` for mods (other games)
+Creates a small installer with **your mods and your configs, never the game**. Your friend opens it, clicks "Install mods" and their game matches yours. "Remove mods" restores the game as it was. The `.exe` does not download or run anything from the internet, validates every path and does not need administrator rights.
 
-| Mods del juego | Crear `.exe` para compartir |
+| Game mods | Create the share `.exe` |
 |---|---|
-| ![Mods del juego](docs/img/juego-mods.png) | ![Compartir](docs/img/compartir-exe.png) |
+| ![Game mods](docs/img/juego-mods.png) | ![Share](docs/img/compartir-exe.png) |
 
-> Windows puede avisar «Windows protegió tu PC» porque el `.exe` todavía no está firmado: «Más información» → «Ejecutar de todas formas».
+> Windows may show "Windows protected your PC" because the `.exe` is not signed yet: "More info" → "Run anyway".
 
-### Conexión con Mexicanland Launcher
-Si tienes Mexicanland Launcher (basado en Prism Launcher), el Builder lo detecta:
-- En **Mis proyectos** ves sus instancias y puedes **importarlas como proyecto** (la instancia original no se toca).
-- En **Exportar**, «**Abrir en Mexicanland Launcher**» crea un `.mrpack` y lo abre ahí para jugarlo.
-- Mexicanland Launcher puede mandar una instancia al Builder con el enlace `launcherbuilder://importar-instancia`. El Builder siempre pregunta antes de importar y solo acepta carpetas de instancias del propio launcher.
+### Mexicanland Launcher integration
+If you have Mexicanland Launcher (based on Prism Launcher), Launcher Builder detects it:
+- In **My projects** you see its instances and can **import them as a project** (the original instance is never modified).
+- In **Export**, "**Open in Mexicanland Launcher**" builds an `.mrpack` and opens it there to play.
+- Mexicanland Launcher can send an instance to Launcher Builder through the `launcherbuilder://importar-instancia` link. Launcher Builder always asks before importing and only accepts instance folders that belong to that launcher.
 
-| Instancias en Mis proyectos | Abrir en Mexicanland Launcher |
+| Instances in My projects | Open in Mexicanland Launcher |
 |---|---|
-| ![Mis proyectos](docs/img/mis-proyectos-mexicanland.png) | ![Exportar a Mexicanland](docs/img/exportar-mexicanland.png) |
+| ![My projects](docs/img/mis-proyectos-mexicanland.png) | ![Export to Mexicanland](docs/img/exportar-mexicanland.png) |
 
-### Y además
-- 8 idiomas: español, inglés, portugués (Brasil), francés, alemán, italiano, ruso y chino.
-- Tutorial guiado la primera vez.
-- Modo PC básica: detecta gráficos débiles y usa ajustes bajos.
-- Comunidad opcional para compartir launchers (requiere tu propio Supabase).
-- App de Android complementaria en `apps/mobile`.
+### Also
+- 8 languages: Spanish, English, Portuguese (Brazil), French, German, Italian, Russian and Chinese.
+- Guided tour on first launch.
+- Low-end PC mode: detects weak graphics and uses low settings.
+- Optional Community to share launchers (requires your own Supabase).
+- Companion Android app in `apps/mobile`.
 
-## Instalar (usuarios)
+## Install (users)
 
-1. Descarga `LauncherBuilder-<versión>-Setup.exe` de la sección **Releases**.
-2. Ábrelo y sigue el instalador (no necesita administrador).
-3. Para buscar en CurseForge o Nexus Mods, pon tus claves en **Ajustes → Conexiones** (ver abajo). Modrinth y Thunderstore funcionan sin clave.
+1. Download `LauncherBuilder-<version>-Setup.exe` from the **Releases** section.
+2. Open it and follow the installer (no administrator rights needed).
+3. To search CurseForge or Nexus Mods, add your API keys in **Settings → Connections** (see below). Modrinth and Thunderstore work without a key.
 
-Requisitos: Windows 10 u 11 de 64 bits. Para jugar Minecraft, la app baja Java sola.
+Requirements: 64-bit Windows 10 or 11. For Minecraft, the app downloads Java by itself.
 
-## Compilar (desarrolladores)
+## Build from source (developers)
 
-Requisitos: **Windows**, **Node.js 20 o más nuevo**, npm y .NET Framework 4 (viene con Windows; se usa para compilar el `.exe` para compartir).
+Requirements: **Windows**, **Node.js 20 or newer**, npm and .NET Framework 4 (included with Windows; used to compile the share `.exe`).
 
 ```powershell
-git clone https://github.com/<tu-usuario>/<repo>.git
-cd <repo>
+git clone https://github.com/dupeosserver-bit/Launcher-Builder.git
+cd Launcher-Builder
 npm install
-npm test                                  # pruebas (vitest)
-npm -w apps/builder run dev               # abrir el Builder en modo desarrollo
-npm -w apps/launcher run dist             # plantilla del launcher (launcher-template.exe)
-npm -w apps/builder run dist              # instalador: apps/builder/dist/LauncherBuilder-Setup.exe
+npm test                                  # tests (vitest)
+npm -w apps/builder run dev               # run Launcher Builder in development mode
+npm -w apps/launcher run dist             # launcher template (launcher-template.exe)
+npm -w apps/builder run dist              # installer: apps/builder/dist/LauncherBuilder-Setup.exe
 ```
 
-### Estructura
+### Project layout
 
-| Carpeta | Qué es |
+| Folder | What it is |
 |---|---|
-| `apps/builder` | La app Launcher Builder (Electron + React) |
-| `apps/launcher` | El launcher que se genera para los jugadores (plantilla `.exe`) |
-| `apps/share-stub` | El instalador chico para compartir mods (C#, se compila con `csc` de Windows) |
-| `apps/mobile` | App de Android complementaria (Capacitor) |
-| `packages/core` | Lógica compartida: modpacks, mods, versiones, actualizaciones |
-| `packages/ui` | Componentes y tema visual |
-| `server/updates` | Servidor opcional para publicar actualizaciones de tus launchers |
-| `supabase` | Nube opcional: migraciones y funciones (cuentas, comunidad, búsqueda de CurseForge) |
+| `apps/builder` | The Launcher Builder app (Electron + React) |
+| `apps/launcher` | The launcher generated for players (`.exe` template) |
+| `apps/share-stub` | The small installer that shares mods (C#, compiled with Windows' `csc`) |
+| `apps/mobile` | Companion Android app (Capacitor) |
+| `packages/core` | Shared logic: modpacks, mods, versions, updates |
+| `packages/ui` | Components and visual theme |
+| `server/updates` | Optional server to publish updates for your launchers |
+| `supabase` | Optional cloud: migrations and functions (accounts, community, CurseForge search) |
 
-## Tus propias claves de API
+The source code comments are in Spanish.
 
-Este repositorio **no trae ninguna clave**. Cada quien usa las suyas:
+## Your own API keys
 
-| Servicio | Para qué | Dónde se consigue |
+This repository **does not include any API keys**. Everyone uses their own:
+
+| Service | What for | Where to get it |
 |---|---|---|
-| CurseForge | Buscar y bajar mods/modpacks de CurseForge | [console.curseforge.com](https://console.curseforge.com/) |
-| Nexus Mods | Mods de juegos de Nexus | [Tu cuenta → API](https://www.nexusmods.com/users/myaccount?tab=api) |
-| Steam Web API | Buscar mods en Steam Workshop | [steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey) |
-| Microsoft (Azure) | Inicio de sesión de los jugadores en tu launcher | [Registrar una app en Azure](https://learn.microsoft.com/entra/identity-platform/quickstart-register-app) |
-| Supabase | Nube opcional (cuentas, comunidad) | [supabase.com](https://supabase.com/) |
+| CurseForge | Search and download CurseForge mods/modpacks | [console.curseforge.com](https://console.curseforge.com/) |
+| Nexus Mods | Mods for Nexus games | [Your account → API](https://www.nexusmods.com/users/myaccount?tab=api) |
+| Steam Web API | Search mods on Steam Workshop | [steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey) |
+| Microsoft (Azure) | Player sign-in in your launcher | [Register an app in Azure](https://learn.microsoft.com/entra/identity-platform/quickstart-register-app) |
+| Supabase | Optional cloud (accounts, community) | [supabase.com](https://supabase.com/) |
 
-**Dos formas de ponerlas:**
+**Two ways to set them:**
 
-1. **En la app (recomendado):** **Ajustes → Conexiones**. Se guardan cifradas con Windows y nunca van dentro de los `.exe` que exportas.
-2. **En desarrollo:** copia `.env.example` como `.env` y llena los valores. `.env` está en `.gitignore`: **nunca lo subas**.
+1. **In the app (recommended):** **Settings → Connections**. They are stored encrypted by Windows and are never included in the `.exe` files you export.
+2. **For development:** copy `.env.example` to `.env` and fill in the values. `.env` is in `.gitignore`: **never commit it**.
 
-Para la nube (Supabase), la clave de CurseForge va como secreto de la función `curseforge-search` (`supabase secrets set CURSEFORGE_API_KEY=...`), nunca en el cliente.
+For the cloud (Supabase), the CurseForge key is stored as a secret of the `curseforge-search` function (`supabase secrets set CURSEFORGE_API_KEY=...`), never in the client.
 
-## Seguridad
+## Security
 
-- Las claves se guardan cifradas (Windows DPAPI) y no se incluyen en los launchers exportados.
-- El `.exe` para compartir no descarga ni ejecuta programas, valida cada ruta y no pide administrador.
-- Los enlaces `launcherbuilder://` siempre piden confirmación y solo aceptan carpetas de instancias válidas.
+- API keys are stored encrypted (Windows DPAPI) and are not included in exported launchers.
+- The share `.exe` does not download or run programs, validates every path and does not ask for administrator rights.
+- `launcherbuilder://` links always ask for confirmation and only accept valid instance folders.
 
-Si encuentras un problema de seguridad, abre un *issue* sin detalles sensibles o escribe al autor en privado.
+If you find a security issue, open an issue without sensitive details or contact the author privately.
 
-## Licencia
+## License
 
-[MIT](LICENSE): puedes usar, copiar, cambiar y distribuir el código (también en proyectos cerrados), siempre que conserves el aviso de copyright.
+[MIT](LICENSE): you may use, copy, modify and distribute the code (including in closed-source projects) as long as you keep the copyright notice.
 
-Minecraft es una marca de Mojang/Microsoft. Este proyecto no está afiliado con Mojang, Microsoft, CurseForge, Modrinth, Nexus Mods, Thunderstore ni Valve. Los launchers generados exigen una cuenta de Minecraft comprada, y el `.exe` para compartir nunca incluye el juego.
+Minecraft is a trademark of Mojang/Microsoft. This project is not affiliated with Mojang, Microsoft, CurseForge, Modrinth, Nexus Mods, Thunderstore or Valve. Generated launchers require a purchased Minecraft account, and the share `.exe` never includes the game.
