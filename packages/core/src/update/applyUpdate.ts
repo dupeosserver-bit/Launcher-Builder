@@ -3,6 +3,7 @@ import { parsePack, type Pack } from '../pack/schema';
 import { downloadFile, sha1File } from '../download/download';
 import { safeJoin } from '../fsutil/safePath';
 import { walkFiles } from '../fsutil/walk';
+import { renameRetry } from '../install/cleanInstall';
 import { ManifestSchema, blobUrl, compareVersions, diffFiles } from './manifest';
 import { UpdateSignatureError, verifyManifest } from './sign';
 
@@ -72,9 +73,11 @@ export async function applyUpdate(pack: Pack, payloadDir: string, onProgress: (d
     if (next.packVersion !== m.packVersion) throw new Error('El pack.json no coincide con el manifiesto');
     if (trusted && next.updateKey !== trusted) throw new UpdateSignatureError('KEY_CHANGED');
     fs.rmSync(old, { recursive: true, force: true });
-    fs.renameSync(payloadDir, old);
-    // Un antivirus puede bloquear el segundo rename: devolver la versión instalada a su sitio.
-    try { fs.renameSync(staging, payloadDir); } catch (e) { fs.renameSync(old, payloadDir); throw e; }
+    // 0.2.38: el antivirus revisa los archivos recién bajados y bloquea la carpeta unos instantes (EPERM al renombrar;
+    // pasó en el CI de GitHub con Defender): se reintenta hasta ~3 s antes de rendirse.
+    renameRetry(payloadDir, old, 10);
+    // Si aun así falla el segundo rename: devolver la versión instalada a su sitio.
+    try { renameRetry(staging, payloadDir, 10); } catch (e) { renameRetry(old, payloadDir, 10); throw e; }
     try { fs.rmSync(old, { recursive: true, force: true }); } catch { /* se limpia en la próxima actualización */ }
     return next;
   } catch (e) { fs.rmSync(staging, { recursive: true, force: true }); throw e; }

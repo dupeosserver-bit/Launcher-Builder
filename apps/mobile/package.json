@@ -1,6 +1,6 @@
 {
   "name": "@lp/mobile",
-  "version": "0.2.37",
+  "version": "0.2.38",
   "private": true,
   "description": "Launcher Builder para Android (Capacitor): crear y editar launchers en el celular; sin descargar ni jugar.",
   "scripts": {

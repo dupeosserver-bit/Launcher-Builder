@@ -121,6 +121,19 @@ describe('buildUpdateFolder + applyUpdate (servidor local)', () => {
     expect(fs.existsSync(payload + '.old')).toBe(false); expect(fs.existsSync(payload + '.new')).toBe(false);
   });
 
+  it('0.2.38: si el antivirus bloquea la carpeta un momento (EPERM), se reintenta y la actualización se aplica', async () => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), 'upd-'));
+    const payload = path.join(root, '.payload'); const v1 = writePack(payload, '1.0.0', { 'mods/a.jar': 'A' });
+    writePack(path.join(root, 'src'), '4.1.0', { 'mods/a.jar': 'A41' }); await buildUpdateFolder(path.join(root, 'src'), served);
+    const real = fs.renameSync; let fails = 2;
+    const spy = vi.spyOn(fs, 'renameSync').mockImplementation((a: any, b: any) => {
+      if (String(a) === payload + '.new' && fails-- > 0) throw Object.assign(new Error('EPERM'), { code: 'EPERM' }); return real(a, b); });
+    let next; try { next = await applyUpdate(v1, payload); } finally { spy.mockRestore(); }
+    expect(next!.packVersion).toBe('4.1.0');
+    expect(fs.readFileSync(path.join(payload, 'mods', 'a.jar'), 'utf8')).toBe('A41');
+    expect(fs.existsSync(payload + '.new')).toBe(false);
+  });
+
   it('si solo falla borrar la carpeta vieja, la actualización cuenta como hecha', async () => {
     const root = fs.mkdtempSync(path.join(os.tmpdir(), 'upd-'));
     const payload = path.join(root, '.payload'); const v1 = writePack(payload, '1.0.0', { 'mods/a.jar': 'A' });
