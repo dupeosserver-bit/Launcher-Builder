@@ -152,6 +152,28 @@ For the cloud (Supabase), the CurseForge key is stored as a secret of the `curse
 
 If you find a security issue, open an issue without sensitive details or contact the author privately.
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+*(Pending: the project has applied / will apply to SignPath Foundation. Until then, release binaries are unsigned.)*
+
+- Only binaries built from this repository by GitHub Actions ([`.github/workflows/build.yml`](.github/workflows/build.yml)) are signed: the Launcher Builder installer and the share `.exe` template. Third-party dependencies are not signed by this project.
+- Every signing request is approved manually.
+
+**Team roles**
+
+| Role | Members |
+|---|---|
+| Committers and reviewers | [@dupeosserver-bit](https://github.com/dupeosserver-bit) |
+| Approvers | [@dupeosserver-bit](https://github.com/dupeosserver-bit) |
+
+All members use two-factor authentication on GitHub and SignPath.
+
+**Privacy policy**
+
+This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. There is no telemetry or analytics. Network access only happens for actions the user starts: searching and downloading mods and game files (Modrinth, CurseForge, Nexus Mods, Thunderstore, Steam Workshop, Mojang, Fabric, Forge, NeoForge), signing in with Microsoft, translating public mod descriptions with Google Translate when the user clicks "Translate", publishing launcher updates to a server the user configures, and the optional Community/accounts features on a Supabase project the user configures. API keys are stored locally, encrypted with Windows DPAPI.
+
 ## License
 
 [MIT](LICENSE): you may use, copy, modify and distribute the code (including in closed-source projects) as long as you keep the copyright notice.

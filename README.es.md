@@ -150,6 +150,28 @@ Para la nube (Supabase), la clave de CurseForge va como secreto de la función `
 
 Si encuentras un problema de seguridad, abre un *issue* sin detalles sensibles o escribe al autor en privado.
 
+## Política de firma de código (Code signing policy)
+
+Firma de código gratis por [SignPath.io](https://about.signpath.io/), certificado de [SignPath Foundation](https://signpath.org/).
+
+*(Pendiente: el proyecto pedirá / pidió la firma a SignPath Foundation. Mientras tanto, los binarios de las versiones no están firmados.)*
+
+- Solo se firman los binarios que GitHub Actions compila desde este repositorio ([`.github/workflows/build.yml`](.github/workflows/build.yml)): el instalador de Launcher Builder y la plantilla del `.exe` para compartir. Las dependencias de terceros no las firma este proyecto.
+- Cada solicitud de firma se aprueba a mano.
+
+**Roles del equipo**
+
+| Rol | Miembros |
+|---|---|
+| Autores y revisores | [@dupeosserver-bit](https://github.com/dupeosserver-bit) |
+| Aprobadores | [@dupeosserver-bit](https://github.com/dupeosserver-bit) |
+
+Todos los miembros usan verificación en dos pasos en GitHub y en SignPath.
+
+**Política de privacidad**
+
+Este programa no transfiere información a otros sistemas en red a menos que lo pida expresamente el usuario o quien lo instala o lo usa. No hay telemetría ni analíticas. Solo se conecta a internet por acciones que inicia el usuario: buscar y bajar mods y archivos del juego (Modrinth, CurseForge, Nexus Mods, Thunderstore, Steam Workshop, Mojang, Fabric, Forge, NeoForge), iniciar sesión con Microsoft, traducir descripciones públicas de mods con Google Translate cuando el usuario pulsa «Traducir», publicar actualizaciones de launchers en un servidor que el usuario configura, y la Comunidad y las cuentas opcionales en un proyecto de Supabase que el usuario configura. Las claves de API se guardan en la PC, cifradas con Windows DPAPI.
+
 ## Licencia
 
 [MIT](LICENSE): puedes usar, copiar, cambiar y distribuir el código (también en proyectos cerrados), siempre que conserves el aviso de copyright.
