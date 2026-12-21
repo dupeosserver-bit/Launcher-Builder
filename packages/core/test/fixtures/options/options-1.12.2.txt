@@ -1,0 +1,8 @@
+version:1343
+fancyGraphics:false
+renderClouds:fast
+particles:1
+maxFps:120
+enableVsync:true
+entityShadows:true
+key_key.jump:key.keyboard.space

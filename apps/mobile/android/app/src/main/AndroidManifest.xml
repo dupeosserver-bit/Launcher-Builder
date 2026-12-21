@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode"
+            android:name=".MainActivity"
+            android:label="@string/title_activity_main"
+            android:theme="@style/AppTheme.NoActionBarLaunch"
+            android:launchMode="singleTask"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Add-ons de Minecraft Bedrock (.mcpack / .mcaddon / .mcworld): la app los recibe y se los pasa a Minecraft (MainActivity).
+                 «Abrir con» desde un explorador de archivos llega de varias formas, por eso hay varios filtros:
+                 1) content:// con el nombre en la ruta (exploradores con FileProvider), con tipo o sin él. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:host="*" />
+                <data android:mimeType="*/*" />
+                <data android:pathPattern=".*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcworld" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:host="*" />
+                <data android:pathPattern=".*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcworld" />
+            </intent-filter>
+            <!-- 2) file:// (exploradores viejos): sin host (un file:// no tiene host y host="*" no coincidiría). -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="file" />
+                <data android:mimeType="*/*" />
+                <data android:pathPattern=".*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcworld" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="file" />
+                <data android:pathPattern=".*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcpack" />
+                <data android:pathPattern=".*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcaddon" />
+                <data android:pathPattern=".*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\..*\\.mcworld" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.mcworld" />
+            </intent-filter>
+            <!-- 3) Descargas y «Archivos» de Android: content://…/document/123, sin nombre en la ruta y con un tipo genérico.
+                 MainActivity lee el nombre real del archivo y avisa si no es un add-on de Minecraft. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/x-zip-compressed" />
+                <data android:mimeType="application/x-mcpack" />
+                <data android:mimeType="application/x-mcaddon" />
+                <data android:mimeType="application/x-mcworld" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/x-mcpack" />
+                <data android:mimeType="application/x-mcaddon" />
+                <data android:mimeType="application/x-mcworld" />
+            </intent-filter>
+
+        </activity>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"></meta-data>
+        </provider>
+    </application>
+
+    <!-- Permissions -->
+
+    <uses-permission android:name="android.permission.INTERNET" />
+</manifest>

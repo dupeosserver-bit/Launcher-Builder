@@ -1,0 +1,44 @@
+# Dependencias
+node_modules/
+
+# Builds e instaladores
+dist/
+dist-*/
+out/
+release/
+*.exe
+*.msi
+*.blockmap
+*.mrpack
+apps/mobile/android/app/build/
+apps/mobile/android/capacitor-cordova-android-plugins/
+apps/mobile/android/app/src/main/assets/
+apps/mobile/android/app/src/main/res/xml/config.xml
+*.apk
+*.aab
+
+# Claves y secretos: NUNCA se suben
+.env
+.env.*
+!.env.example
+apis.env
+*.pem
+*.pfx
+*.p12
+*.key
+*.jks
+*.keystore
+keystore.properties
+local.properties
+tokens.json
+
+# Edición para amigos: conexiones generadas al armar
+apps/builder/build/edition.json
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+coverage/

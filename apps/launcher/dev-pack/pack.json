@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "dev-pack",
+  "name": "Dev Pack",
+  "packVersion": "1.0.0",
+  "minecraft": "1.21.1",
+  "loader": {
+    "type": "vanilla"
+  },
+  "memory": {
+    "minMb": 1024,
+    "maxMb": 3072
+  },
+  "options": {
+    "renderDistance": 8,
+    "keybinds": {}
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Launcher Builder</string>
+    <string name="title_activity_main">Launcher Builder</string>
+    <string name="package_name">org.mexicanland.launcherbuilder</string>
+    <string name="custom_url_scheme">org.mexicanland.launcherbuilder</string>
+    <string name="minecraft_no_instalado">Minecraft is not installed. Choose another app to open the add-on.</string>
+    <string name="minecraft_error_archivo">Could not read the add-on file.</string>
+    <string name="minecraft_no_es_addon">Launcher Builder only opens Minecraft add-ons (.mcpack, .mcaddon, .mcworld).</string>
+    <string name="minecraft_pasando">Sending the add-on to Minecraft…</string>
+</resources>

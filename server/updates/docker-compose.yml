@@ -1,0 +1,35 @@
+# Opcional: servidor de actualizaciones (+ Caddy con HTTPS si se pide el perfil «con-caddy»).
+# Si el VPS ya tiene Caddy o nginx, usa solo el servicio «updates» y apunta tu proxy a 127.0.0.1:8787.
+#   docker compose up -d                       (solo el servidor)
+#   docker compose --profile con-caddy up -d   (servidor + Caddy)
+services:
+  updates:
+    image: node:22-alpine
+    restart: unless-stopped
+    working_dir: /app
+    command: ["node", "server.mjs"]
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      DATA_DIR: /data
+    volumes:
+      - ./server.mjs:/app/server.mjs:ro
+      - ./data:/data
+    ports:
+      - "127.0.0.1:8787:8787"
+    read_only: true
+    user: "1000:1000"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    profiles: ["con-caddy"]
+    network_mode: host
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+volumes:
+  caddy-data:
+  caddy-config:

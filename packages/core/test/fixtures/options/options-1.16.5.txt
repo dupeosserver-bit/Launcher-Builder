@@ -1,0 +1,7 @@
+version:2586
+graphicsMode:2
+renderClouds:false
+particles:2
+maxFps:60
+enableVsync:false
+entityShadows:false

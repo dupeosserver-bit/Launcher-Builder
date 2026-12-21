@@ -1,0 +1,14 @@
+appId: lp.builder
+electronVersion: 45.3.2
+# Sin módulos nativos; evita que electron-builder ejecute "npm install --production" en el workspace
+npmRebuild: false
+productName: Launcher Builder
+directories: { output: dist }
+files: ["out/**/*"]
+# La plantilla del launcher y rcedit viajan como recursos (fuera del asar, rcedit debe poder ejecutarse)
+extraResources:
+  - { from: ../launcher/dist/launcher-template.exe, to: launcher-template.exe }
+  - { from: ../share-stub/dist/share-template.exe, to: share-template.exe }
+  - { from: ../../node_modules/rcedit/bin/rcedit-x64.exe, to: rcedit-x64.exe }
+win: { target: nsis }
+nsis: { artifactName: LauncherBuilder-Setup.exe, oneClick: false, allowToChangeInstallationDirectory: true }

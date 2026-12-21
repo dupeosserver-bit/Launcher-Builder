@@ -1,0 +1,162 @@
+/* Estilo global de la serie (paso «Estilo» del Builder). Variables puestas por seriesAttrs() en .lp-series:
+   lo usan el launcher del jugador (pantalla principal y de entrada) y la vista previa del Builder. */
+@import '@fontsource/inter/700.css'; @import '@fontsource/inter/800.css';
+@import '@fontsource/manrope/400.css'; @import '@fontsource/manrope/600.css'; @import '@fontsource/manrope/700.css'; @import '@fontsource/manrope/800.css';
+@import '@fontsource/montserrat/800.css';
+@import '@fontsource/poppins/400.css'; @import '@fontsource/poppins/600.css'; @import '@fontsource/poppins/700.css'; @import '@fontsource/poppins/800.css';
+@import '@fontsource/outfit/400.css'; @import '@fontsource/outfit/600.css'; @import '@fontsource/outfit/700.css'; @import '@fontsource/outfit/800.css';
+@import '@fontsource/rubik/400.css'; @import '@fontsource/rubik/600.css'; @import '@fontsource/rubik/700.css'; @import '@fontsource/rubik/800.css';
+@import '@fontsource/bebas-neue/400.css';
+@import '@fontsource/silkscreen/400.css'; @import '@fontsource/silkscreen/700.css';
+@import '@fontsource/cinzel/600.css'; @import '@fontsource/cinzel/800.css';
+
+.lp-series { font-family: var(--s-font); color: var(--s-text); --radius: var(--s-radius); }
+.lp-series .lp-canvas { background: var(--s-bg); }
+.lp-series .lp-bg { filter: blur(var(--s-blur)); transform: scale(var(--s-zoom)); }
+.lp-series .lp-canvas::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: rgba(0, 0, 0, var(--s-dim)); }
+
+/* Títulos y botón principal con la tipografía de títulos (y en mayúsculas si se eligió). */
+.lp-series :is(h1, .title, .pv-title, .lp-text, .brand-top, .blogin-title, .news-panel h3, button.primary) { font-family: var(--s-title); text-transform: var(--s-upper); }
+.lp-series.s-title-thin :is(h1, .title, .pv-title, .lp-text, .brand-top, .blogin-title, .news-panel h3, button.primary) { font-weight: 400; letter-spacing: .05em; }
+
+/* Tarjetas y botones: transparencia, color y esquinas del estilo. */
+.lp-series :is(.lp-item > button:not(.primary), .lp-custom, .news-panel, .srv-pill, .blogin-sheet, .pv-chip) { background: var(--s-card); }
+.lp-series :is(.lp-item > button, .lp-custom, .news-panel, .pv-chip, .blogin-sheet) { border-radius: var(--s-radius); }
+.lp-series .blogin-bar { background: var(--s-card); }
+.lp-series .blogin-bg { filter: blur(max(var(--s-blur), 8px)) brightness(calc(1 - max(var(--s-dim), .35))); }
+
+/* Brillo sutil: halo del color de la serie abajo y alrededor del botón principal. */
+.lp-series.s-glow .lp-canvas::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(70% 45% at 50% 105%, color-mix(in srgb, var(--accent) 28%, transparent), transparent 70%); }
+.lp-series.s-glow button.primary { box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent), 0 10px 44px color-mix(in srgb, var(--accent) 45%, transparent); }
+.lp-series.s-glow :is(.news-panel, .blogin-bar) { box-shadow: 0 0 0 1px rgba(255, 255, 255, .06), 0 12px 40px rgba(0, 0, 0, .45); }
+
+/* Novedades grandes (plantilla «Comunidad»). */
+.lp-series.s-news-large .news-panel { width: min(440px, 38%); top: 90px; bottom: 90px; overflow: auto; padding: 22px; }
+.lp-series.s-news-large .news-panel article b { font-size: 17px; }
+.lp-series.s-news-large .news-panel article p { -webkit-line-clamp: 5; font-size: 14px; }
+
+/* Animaciones apagadas. */
+.lp-series.s-still *, .lp-series.s-still *::before, .lp-series.s-still *::after { animation: none !important; transition: none !important; }
+
+/* ───────── Bloques con datos (Fase 2) ───────── */
+.lpw { box-sizing: border-box; width: 100%; color: var(--s-text, #fff); font-family: var(--s-font, inherit); text-align: left; white-space: normal;
+  background: var(--s-card, rgba(21, 21, 26, .82)); border: 1px solid rgba(255, 255, 255, .08); border-radius: var(--s-radius, 14px);
+  backdrop-filter: blur(10px); padding: 14px 16px; }
+/* .lp-canvas delante: los títulos del Builder (.body h3) no deben cambiar los bloques del lienzo. */
+.lpw h3, .lp-canvas .lpw h3 { margin: 0 0 8px; font: 800 13px var(--s-title, Montserrat), Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.lpw-empty { opacity: .6; font-size: 13px; margin: 0; }
+.lpw-news article + article { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .07); }
+.lpw-news small { color: var(--accent); font-weight: 700; font-size: 11px; } .lpw-news b { display: block; font-size: 15px; }
+.lpw-news p { margin: 2px 0 0; opacity: .78; font-size: 13px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+/* Completo (editor visual y ventanita «Noticias»): todo el texto, con sus saltos de línea, y scroll dentro del bloque. */
+.lpw-news-full { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.lpw-news-full h3 { flex: none; }
+.lpw-news-full .lpw-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; padding-right: 6px; margin-right: -6px; outline: none;
+  scrollbar-width: auto; scrollbar-color: auto; }
+/* Solo ::-webkit-scrollbar (Electron): con scrollbar-width/scrollbar-color (como pone el Builder a todo) Chromium usa la barra estándar con flechas. */
+.lpw-news-full .lpw-scroll::-webkit-scrollbar { width: 6px; }
+.lpw-news-full .lpw-scroll::-webkit-scrollbar-track { background: transparent; }
+.lpw-news-full .lpw-scroll::-webkit-scrollbar-button { display: none; height: 0; }
+.lpw-news-full .lpw-scroll::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, .22); border-radius: 6px; }
+.lpw-news-full .lpw-scroll::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, .38); }
+.lpw-news-full b { line-height: 1.3; overflow-wrap: anywhere; }
+.lpw-news-full p { display: block; -webkit-line-clamp: none; overflow: visible; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.45; opacity: .85; margin-top: 4px; }
+.lp-series.s-light .lpw-news-full .lpw-scroll::-webkit-scrollbar-thumb { background: rgba(0, 0, 0, .25); }
+.lpw-server-wrap { position: relative; }
+.lpw-server { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer; min-height: 0; }
+.lpw-server:disabled { cursor: default; opacity: 1; }
+.lpw-srv-txt { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.lpw-srv-txt small { white-space: nowrap; }
+.lpw-srv-list { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 50; max-height: 260px; overflow: auto; padding: 10px 12px; border-radius: 12px;
+  background: rgba(14, 13, 20, .95); color: #fff; box-shadow: 0 12px 30px rgba(0, 0, 0, .5); text-align: left; }
+.lpw-srv-list header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+.lpw-srv-list header button { width: 26px; height: 26px; min-height: 0; padding: 0; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .12); color: #fff; cursor: pointer; }
+.lpw-srv-list ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 4px 10px; font-size: 13px; }
+.lpw-srv-list p { margin: 0; font-size: 13px; opacity: .8; } .lpw-srv-list small { display: block; margin-top: 6px; opacity: .6; font-size: 11.5px; }
+.lpw-server small { opacity: .6; overflow: hidden; text-overflow: ellipsis; }
+.lpw-server strong { font: 800 20px var(--s-title, Montserrat), sans-serif; } .lpw-server strong small { font-size: 12px; }
+.lpw-dot { width: 12px; height: 12px; border-radius: 50%; background: #9ca3af; flex: none; } .lpw-dot.on { background: #34d399; box-shadow: 0 0 10px #34d399; }
+.lpw-req { padding: 18px 20px; } .lpw-req-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.lpw-req-head h3 { margin: 0; font-size: 15px; }
+.lpw-tabs { display: inline-flex; padding: 3px; border-radius: 99px; background: rgba(0, 0, 0, .3); }
+.lpw-tabs button { border: 0; background: none; color: inherit; opacity: .65; padding: 5px 14px; border-radius: 99px; font-weight: 700; cursor: pointer; }
+.lpw-tabs button.on { opacity: 1; background: rgba(255, 255, 255, .1); }
+.lpw-req table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.lpw-req th, .lpw-req td { padding: 9px 10px; border-top: 1px solid rgba(255, 255, 255, .07); text-align: left; vertical-align: top; }
+.lpw-req thead th { border-top: 0; font-weight: 700; } .lpw-req tbody th { font-weight: 500; opacity: .65; width: 30%; }
+.lpw-req td { font-weight: 700; white-space: pre-line; } .lpw-req .rec { background: rgba(255, 255, 255, .03); }
+.lpw-fps { margin-left: 6px; padding: 2px 8px; border-radius: 99px; border: 1px solid rgba(255, 255, 255, .12); font-size: 11px; opacity: .8; font-weight: 600; }
+.lpw-socials { display: flex; gap: 6px; padding: 8px; border-radius: 99px; width: auto; } .lpw-socials.vertical { flex-direction: column; }
+.lpw-socials button { width: 40px; height: 40px; min-height: 0; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: none; color: inherit; cursor: pointer; }
+.lpw-socials button:hover { background: rgba(255, 255, 255, .1); } .lpw-empty-socials { font-size: 12px; opacity: .6; padding: 10px 14px; }
+.lpw-discord { display: flex; align-items: center; gap: 12px; cursor: pointer; font: inherit; } .lpw-discord svg { color: #8b9cff; flex: none; }
+.lpw-discord span { display: flex; flex-direction: column; } .lpw-discord b { font-size: 17px; } .lpw-discord small { opacity: .65; font-size: 12px; }
+.lpw-discord:hover:not(:disabled) { border-color: rgba(139, 156, 255, .5); }
+.lpw-progress { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+.lpw-progress > div { flex: 1; height: 6px; border-radius: 99px; background: rgba(255, 255, 255, .12); overflow: hidden; }
+.lpw-progress i { display: block; height: 100%; background: var(--accent); border-radius: inherit; transition: width .3s; } .lpw-progress b { font-size: 12px; min-width: 36px; text-align: right; }
+.lpw-text { font-size: 14px; line-height: 1.5; white-space: pre-line; }
+.lpw-gallery { position: relative; padding: 0; overflow: hidden; aspect-ratio: 16 / 9; }
+.lpw-gallery img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s; } .lpw-gallery img.on { opacity: 1; }
+.lpw-gallery.lpw-empty { display: grid; place-items: center; font-size: 13px; }
+.lpw-dots { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 6px; }
+.lpw-dots button { width: 8px; height: 8px; min-height: 0; padding: 0; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .45); cursor: pointer; }
+.lpw-dots button.on { background: #fff; width: 20px; border-radius: 99px; }
+.lpw-mascot { display: block; width: 100%; height: auto; pointer-events: none; }
+.lp-item.sized > .lpw-socials:first-child { width: auto; }
+
+/* Botones de la entrada armada con bloques (launcher y vista previa del Builder). */
+.lpl-lang { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 99px; font-weight: 700; font-size: 13px;
+  color: #fff; background: var(--s-card, rgba(12, 10, 18, .72)); cursor: pointer; margin: 0; }
+.lpl-lang select { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.lpl-ms { display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 22px; border-radius: 99px; border: 0; font-weight: 700; font-size: 15px;
+  background: var(--accent, #e11d48); color: #fff; cursor: pointer; white-space: nowrap; }
+.lpl-ms:hover:not(:disabled) { filter: brightness(1.12); } .lpl-ms:disabled { opacity: .7; }
+.lpl-alt { height: 40px; padding: 0 16px; border-radius: 99px; border: 0; background: rgba(255, 255, 255, .1); color: #fff; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.lpl-alt:hover, .lpl-alt[aria-expanded="true"] { background: rgba(255, 255, 255, .18); }
+.lpl-keep { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #fff; cursor: pointer; margin: 0; white-space: nowrap; }
+.lpl-keep input { width: 16px; height: 16px; margin: 0; accent-color: var(--accent, #e11d48); }
+/* Los botones de la entrada mantienen su aspecto aunque estén dentro del lienzo (le ganan a los estilos generales de botón). */
+.lp-item > button.lpl-ms { background: var(--accent, #e11d48) !important; color: #fff !important; border: 0 !important; border-radius: 99px !important; }
+.lp-item > button.lpl-alt { background: rgba(255, 255, 255, .1) !important; color: #fff !important; border: 0 !important; border-radius: 99px !important; }
+.lp-item > button.lpl-alt:hover, .lp-item > button.lpl-alt[aria-expanded="true"] { background: rgba(255, 255, 255, .18) !important; }
+/* Paneles con las esquinas del estilo de la serie. */
+.lp-series .lp-panel { border-radius: var(--s-radius); }
+/* Los bloques llevan su propia alineación (la regla de los botones estirados los centraría). */
+.lp-item.sized > .lpw:first-child { text-align: left; justify-content: flex-start; }
+
+/* Texto de botones, saludo y títulos con el color del estilo (en fondos claros, sin sombras oscuras). */
+.lp-series :is(.lp-item > button:not(.primary), .lp-custom, .pv-chip, .pv-hello, .hello, .title, .pv-title, .brand-top, .tier) { color: var(--s-text); }
+.lp-series.s-light :is(.title, .pv-title, .brand-top, .lp-text, .lp-title, .hello) { text-shadow: none; }
+.lp-series.s-light :is(.pv-hello, .hello, .pv-chip) { background: var(--s-card); }
+.lp-series.s-light .lp-canvas::after { background: rgba(255, 255, 255, var(--s-dim)); }
+.lp-series.s-light .lpw { border-color: rgba(0, 0, 0, .08); box-shadow: 0 8px 30px rgba(0, 0, 0, .08); }
+.lp-series.s-light :is(.lpw-req th, .lpw-req td, .lpw-news article + article) { border-color: rgba(0, 0, 0, .08); }
+.lp-series.s-light .lp-item > button:not(.primary) { border-color: rgba(0, 0, 0, .1); box-shadow: 0 4px 14px rgba(0, 0, 0, .06); }
+/* Viñeta (Terror). */
+.lp-series.s-vignette .lp-canvas::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(0, 0, 0, .8) 100%); }
+/* Bordes neón: brillan con el color de la serie. */
+.lp-series.s-neon :is(.lp-item > button, .lpw, .news-panel, .blogin-bar, .lp-custom) {
+  border: 1px solid color-mix(in srgb, var(--accent) 75%, transparent) !important;
+  box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 45%, transparent), inset 0 0 10px color-mix(in srgb, var(--accent) 18%, transparent); }
+.lp-series.s-neon :is(.title, .pv-title, .lp-text, .lp-title) { text-shadow: 0 0 18px color-mix(in srgb, var(--accent) 80%, transparent), 0 0 4px color-mix(in srgb, var(--accent) 60%, transparent); }
+/* Cristal: vidrio esmerilado sobre el fondo. */
+.lp-series.s-glass :is(.lp-item > button:not(.primary), .lpw, .news-panel, .lp-custom, .pv-chip, .lp-panel, .blogin-bar, .blogin-sheet) {
+  backdrop-filter: blur(18px) saturate(1.5); border: 1px solid rgba(255, 255, 255, .24); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 10px 30px rgba(0, 0, 0, .25); }
+/* Panel fijo de novedades con los colores del estilo (en fondos claros no queda blanco sobre blanco). */
+.lp-series .news-panel { color: var(--s-text); }
+.lp-series .news-panel article p { color: var(--s-text); opacity: .75; }
+.lp-series .news-panel article small { color: var(--accent); }
+
+/* El lienzo es un contenedor: el logo y lo que se mida en cqw/cqh se ajusta al tamaño del lienzo, no al de la imagen. */
+.lp-canvas { container-type: size; }
+
+/* Toda la interfaz del jugador usa el estilo de la serie (no los temas del Builder): fondo, superficies, texto y bordes. */
+/* Las superficies salen del FONDO de la serie con un toque del color de tarjeta (en «Cristal» la tarjeta es blanca translúcida:
+   usarla sólida dejaría letras blancas sobre blanco). */
+.lp-series { --bg: var(--s-bg); --surface: color-mix(in srgb, var(--s-card-solid) 10%, var(--s-bg)); --surface-2: color-mix(in srgb, var(--s-card-solid) 18%, var(--s-bg));
+  --text: var(--s-text); --muted: color-mix(in srgb, var(--s-text) 62%, transparent); --border: color-mix(in srgb, var(--s-text) 14%, transparent);
+  --hover-bg: color-mix(in srgb, var(--s-text) 10%, var(--s-bg)); --hover-border: color-mix(in srgb, var(--s-text) 26%, transparent);
+  --glass: color-mix(in srgb, var(--s-card-solid) 12%, transparent); --glass-strong: color-mix(in srgb, var(--s-card-solid) 10%, var(--s-bg)); }

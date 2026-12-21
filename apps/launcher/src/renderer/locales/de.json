@@ -1,0 +1,221 @@
+{
+  "common": {
+    "back": "Zurück",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "remove": "Löschen",
+    "close": "Schließen",
+    "done": "Fertig"
+  },
+  "home": {
+    "login": "Mit Microsoft anmelden",
+    "hello": "Hallo, {{name}}",
+    "play": "SPIELEN",
+    "preparing": "Wird vorbereitet…",
+    "quality": "Qualität",
+    "choose": "Auswählen…",
+    "tierLow": "Niedrig (schwacher PC)",
+    "tierMedium": "Mittel",
+    "tierHigh": "Hoch (starker PC)",
+    "keys": "Tasten",
+    "options": "Optionen",
+    "skin": "Skin ändern",
+    "logout": "Abmelden",
+    "settings": "Einstellungen",
+    "openFolder": "Ordner {{folder}} öffnen",
+    "openLogs": "Log-Ordner öffnen",
+    "news": "Neuigkeiten",
+    "srvOnline": "Online",
+    "srvOffline": "Offline"
+  },
+  "stages": {
+    "update": "Pack wird aktualisiert",
+    "java": "Java wird installiert",
+    "minecraft": "Minecraft wird heruntergeladen",
+    "loader": "Loader wird installiert",
+    "files": "Dateien werden heruntergeladen",
+    "options": "Einstellungen werden angewendet"
+  },
+  "errors": {
+    "loginFirst": "Bitte zuerst anmelden.",
+    "manual": "Einige Dateien müssen manuell heruntergeladen und in ihren Ordner gelegt werden.",
+    "crash": "Das Spiel wurde beim Start beendet.",
+    "update": "Aktualisierung fehlgeschlagen ({{reason}}); es wird die installierte Version gespielt.",
+    "needMicrosoft": "Du brauchst ein Microsoft-Konto.",
+    "skinInvalid": "The skin must be a 64x64 or 64x32 PNG (max 1 MB).",
+    "skinUrl": "The link is not valid (it must start with http:// or https://).",
+    "skinDownload": "Could not download the image from the link."
+  },
+  "options": {
+    "title": "Spieloptionen",
+    "keysTitle": "Tasten",
+    "hint": "Minecraft {{mc}} · Änderungen werden sofort gespeichert und gelten beim nächsten Spielstart.",
+    "varsHint": "Deine eigenen Variablen: Sie kommen zu denen des Pack-Erstellers hinzu."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "account": "Launcher-Konto",
+    "accountHint": "Dein Konto ohne Premium (Name, E-Mail und Passwort). Künftig wird es in der Cloud synchronisiert.",
+    "manageAccount": "Konto verwalten",
+    "ram": "Arbeitsspeicher",
+    "ramHint": "Wie viel RAM das Spiel nutzt (dein PC hat {{gb}} GB; 2 GB bleiben für das System).",
+    "afterLaunch": "Beim Spielstart",
+    "afterDefault": "Wie vom Ersteller ({{what}})",
+    "after": {
+      "minimize": "Launcher minimieren",
+      "close": "Launcher schließen",
+      "keep": "Offen lassen"
+    }
+  },
+  "account": {
+    "title": "Konto",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "logout": "Abmelden",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "password2": "Passwort wiederholen",
+    "loggedAs": "Angemeldet als {{name}} ({{email}})",
+    "mockWarning": "Testmodus: Es gibt noch keinen Kontenserver. Konten werden nur auf diesem PC gespeichert (gehasht, nie das Klartext-Passwort); später werden sie in der Cloud synchronisiert.",
+    "msHint": "Dieses Konto ist unabhängig von deinem Microsoft-/Minecraft-Konto.",
+    "rules": {
+      "length": "Mindestens 8 Zeichen",
+      "letter": "Mindestens ein Buchstabe",
+      "number": "Mindestens eine Zahl"
+    },
+    "errors": {
+      "email": "Gib eine gültige E-Mail ein.",
+      "weak": "Das Passwort erfüllt die Anforderungen nicht.",
+      "exists": "Mit dieser E-Mail gibt es bereits ein Konto.",
+      "credentials": "E-Mail oder Passwort falsch.",
+      "mismatch": "Die Passwörter stimmen nicht überein.",
+      "username": "Der Name muss 3 bis 16 Buchstaben, Zahlen oder _ haben.",
+      "notConfigured": "Konten sind in diesem Launcher noch nicht verfügbar. Der Ersteller dieses Launchers muss die Einrichtung noch abschließen."
+    },
+    "username": "Spielername"
+  },
+  "login": {
+    "premium": "Premium-Konto",
+    "premiumHint": "Melde dich mit dem Microsoft-Konto an, das Minecraft besitzt. Es wird gespeichert, du musst es nicht erneut tun.",
+    "offline": "Ohne Premium",
+    "offlineHint": "Erstelle ein Konto mit Spielername, E-Mail und Passwort (oder melde dich damit an). Du spielst im Offline-Modus mit diesem Namen.",
+    "offlineBadge": "ohne Premium",
+    "premiumOff": "Die Microsoft-Anmeldung ist noch nicht verfügbar. Der Ersteller dieses Launchers muss die Einrichtung noch abschließen.",
+    "keep": "Angemeldet bleiben",
+    "noPremium": "Ohne Premium",
+    "withAccount": "Anmelden",
+    "language": "Sprache",
+    "discordMembers": "{{n}} Mitglieder auf Discord",
+    "minimize": "Minimieren",
+    "closeWin": "Schließen"
+  },
+  "skin": {
+    "title": "Skin",
+    "hint": "Upload a 64x64 (or 64x32) PNG or paste a direct link to the image.",
+    "classic": "Classic (wide arms)",
+    "slim": "Slim (thin arms)",
+    "file": "Upload PNG file…",
+    "fromUrl": "Use link",
+    "uploading": "Changing skin…",
+    "done": "Skin changed! You will see it next time you join the game.",
+    "offline": "Changing your skin is only available with a premium Microsoft account. Non-premium accounts have no skin on Mojang servers."
+  },
+  "sound": {
+    "title": "Ton",
+    "mute": "Stummschalten",
+    "unmute": "Ton an",
+    "volume": "Lautstärke",
+    "muteAll": "Musik und Videos stummschalten"
+  },
+  "params": {
+    "title": "Einstellungen",
+    "autosave": "Automatisch gespeichert",
+    "close": "Schließen",
+    "tab": {
+      "game": "Spiel",
+      "keys": "Tasten",
+      "launcher": "Launcher",
+      "account": "Konto",
+      "sound": "Ton",
+      "diag": "Diagnose"
+    },
+    "sub": {
+      "game": "Qualität, Speicher und Fenster von Minecraft.",
+      "keys": "Tasten des Spiels und der Mods.",
+      "launcher": "Sprache und was der Launcher beim Spielstart macht.",
+      "account": "Dein Profil und dein Skin.",
+      "sound": "Musik und Videos des Launchers.",
+      "diag": "Wie lange der Launcher zum Öffnen braucht und PC-Daten, um Hilfe zu bekommen."
+    },
+    "performance": "Leistung",
+    "ram": "Zugewiesener Speicher",
+    "ramHint": "Für Minecraft reserviert, von {{gb}} GB deines PCs.",
+    "window": "Fenstergröße",
+    "windowHint": "Größe des Spielfensters beim Start.",
+    "windowAuto": "Wie im Spiel",
+    "fullscreen": "Vollbild",
+    "gameOptions": "Spieloptionen",
+    "advanced": "Erweitert",
+    "jvm": "JVM-Argumente",
+    "jvmHint": "Für erfahrene Spieler: Ein Fehler hier kann den Spielstart verhindern.",
+    "keepHint": "Aus: Beim Schließen des Launchers wirst du abgemeldet.",
+    "premium": "Microsoft-Konto (Premium)",
+    "offline": "Launcher-Konto (ohne Premium)",
+    "drag": "Zum Drehen ziehen",
+    "timeline": "Startablauf",
+    "total": "Gesamt: {{ms}} ms",
+    "step": {
+      "main": "Programm starten",
+      "ready": "Electron vorbereiten",
+      "pack": "Pack lesen",
+      "window": "Fenster erstellen",
+      "loaded": "Oberfläche laden",
+      "ui": "Launcher anzeigen"
+    },
+    "system": "Dein PC",
+    "sys": {
+      "os": "System",
+      "arch": "Architektur",
+      "cpu": "Prozessor",
+      "cores": "Kerne",
+      "ram": "Speicher",
+      "mc": "Minecraft",
+      "pack": "Pack"
+    },
+    "copy": "Bericht kopieren",
+    "copied": "Kopiert",
+    "reportHint": "Der Bericht enthält nur diese Zeiten und PC-Daten: keinen Namen, keine E-Mail, keine Dateien.",
+    "ramLocked": "Der Ersteller der Serie hat den Speicher festgelegt, damit das Pack gut läuft.",
+    "ramRange": "Vom Ersteller empfohlen: {{rec}} GB. Du kannst bis {{min}} GB senken oder bis {{max}} GB erhöhen (dein PC hat {{total}} GB; 2 GB bleiben fürs System).",
+    "ramRec": "Vom Ersteller empfohlen",
+    "ramMin": "Minimum des Erstellers (nicht weniger)"
+  },
+  "update": {
+    "checking": "Suche nach Updates…",
+    "updating": "Aktualisierung auf v{{v}}",
+    "done": "Auf v{{v}} aktualisiert",
+    "failed": "Update fehlgeschlagen; du kannst v{{v}} spielen",
+    "retry": "Erneut versuchen",
+    "close": "Hinweis schließen",
+    "why": {
+      "dns": "Update-Server nicht gefunden (Internet oder DNS prüfen)",
+      "down": "Der Update-Server antwortet nicht",
+      "timeout": "Der Server hat zu lange gebraucht",
+      "bad": "Der Server hat kein gültiges Update geschickt",
+      "cert": "Das Zertifikat des Servers ist ungültig",
+      "signature": "Das Update ist nicht vom Ersteller dieses Launchers signiert: Es wurde nichts installiert."
+    }
+  },
+  "lowEnd": {
+    "title": "PC mit einfacher Grafik",
+    "toggle": "Niedrig-Modus für einfache Grafik (mehr FPS)",
+    "notice": "Wir haben einen PC mit einfacher Grafik erkannt und nutzen den Niedrig-Modus. Du kannst das in den Einstellungen ändern.",
+    "detected": "Deine Grafikkarte ({{gpu}}) ist einfach: schnelle Grafik, geringere Sichtweite und keine schweren Ressourcenpakete.",
+    "notDetected": "Deine Grafikkarte: {{gpu}}. Aktiviere es, wenn das Spiel langsam ist.",
+    "hint": "Schnelle Grafik, geringere Sichtweite und keine schweren Ressourcenpakete. Aktiviere es, wenn das Spiel langsam ist."
+  },
+  "cleanInstall": {
+    "notice": "Diese Version wurde neu installiert. Deine Welten, Screenshots und Schematics sind noch da; der Rest liegt im Ordner «game.antes-…»."
+  }
+}

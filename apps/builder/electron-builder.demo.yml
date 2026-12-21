@@ -1,0 +1,15 @@
+# Edición demo: el Builder normal con su propia carpeta; sin llaves secretas (build/edition.json, no va al repo).
+# Se instala aparte (otro nombre y su propia carpeta %APPDATA%\LauncherBuilderDemo). Armar: ver scripts/make-demo.cjs
+appId: lp.builder.demo
+electronVersion: 45.3.2
+npmRebuild: false
+productName: Launcher Builder Demo
+directories: { output: dist-demo }
+files: ["out/**/*"]
+extraResources:
+  - { from: ../launcher/dist/launcher-template.exe, to: launcher-template.exe }
+  - { from: ../share-stub/dist/share-template.exe, to: share-template.exe }
+  - { from: ../../node_modules/rcedit/bin/rcedit-x64.exe, to: rcedit-x64.exe }
+  - { from: build/edition.json, to: edition.json }
+win: { target: nsis }
+nsis: { artifactName: LauncherBuilder-Demo-Setup.exe, oneClick: false, allowToChangeInstallationDirectory: true }

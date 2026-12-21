@@ -1,0 +1,3 @@
+ofFogType:1
+ofClouds:3
+ofCloudsHeight:0.0

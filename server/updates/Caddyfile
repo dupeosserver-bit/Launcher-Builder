@@ -1,0 +1,7 @@
+# Caddy pone el HTTPS solo (certificado automático). Cambia el dominio si usas otro.
+updates.mexicanland.org {
+	request_body {
+		max_size 520MB
+	}
+	reverse_proxy 127.0.0.1:8787
+}

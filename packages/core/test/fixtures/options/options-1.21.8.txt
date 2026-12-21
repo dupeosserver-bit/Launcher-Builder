@@ -1,0 +1,10 @@
+version:4440
+ao:true
+graphicsMode:1
+maxFps:260
+particles:0
+renderClouds:"true"
+cloudRange:128
+enableVsync:true
+entityShadows:true
+graphicsPreset:"fancy"

@@ -1,0 +1,15 @@
+# Edición para amigos: el mismo Builder con las conexiones de Mexicanland fijas (build/edition.json, sin llaves secretas).
+# Se instala aparte del Builder normal. Armar: npm -w apps/builder run dist:amigos
+appId: lp.builder.amigos
+electronVersion: 45.3.2
+npmRebuild: false
+productName: Launcher Builder Mexicanland
+directories: { output: dist-amigos }
+files: ["out/**/*"]
+extraResources:
+  - { from: ../launcher/dist/launcher-template.exe, to: launcher-template.exe }
+  - { from: ../share-stub/dist/share-template.exe, to: share-template.exe }
+  - { from: ../../node_modules/rcedit/bin/rcedit-x64.exe, to: rcedit-x64.exe }
+  - { from: build/edition.json, to: edition.json }
+win: { target: nsis }
+nsis: { artifactName: LauncherBuilder-Mexicanland-Setup.exe, oneClick: false, allowToChangeInstallationDirectory: true }

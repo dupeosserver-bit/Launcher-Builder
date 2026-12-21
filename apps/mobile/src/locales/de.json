@@ -1,0 +1,145 @@
+{
+  "layout": {
+    "hint": "Tippe ein Element an und ziehe es mit dem Finger, wohin du willst. Du kannst Buttons, Texte, Bilder, GIFs, Videos, deine Figur, Panels und Trenner hinzufügen."
+  },
+  "m": {
+    "common": { "loading": "Lädt…", "remove": "Entfernen", "cancel": "Abbrechen" },
+    "tab": { "menu": "Menü", "inicio": "Start", "explorar": "Entdecken", "nuevo": "Neuer Launcher", "comunidad": "Community", "novedades": "News", "cuenta": "Konto" },
+    "home": {
+      "title": "Meine Launcher", "synced": "Alles mit deinem PC synchronisiert",
+      "empty": "In deinem Konto gibt es noch keine Launcher. Öffne am PC den Builder mit deinem Konto, dann erscheinen deine Projekte hier; oder erstelle einen mit «+».",
+      "editedPc": "am PC bearbeitet {{when}}", "editedPhone": "am Handy bearbeitet {{when}}"
+    },
+    "new": {
+      "title": "Neuer Launcher", "name": "Name deiner Serie", "namePh": "Meine Serie", "game": "Spiel", "template": "Vorlage",
+      "hint": "Er wird in deinem Konto gespeichert und du siehst ihn auch im Builder auf deinem PC. Du kannst später alles ändern.", "create": "Erstellen", "creating": "Wird erstellt…"
+    },
+    "games": {
+      "java": "Minecraft Java", "pcOnlyTitle": "Nur am PC",
+      "pcOnly": "Am Handy siehst du Mods und speicherst sie in deinem Projekt. Herunterladen und ins Spiel bringen geht im Builder auf deinem PC.",
+      "anticheat": "Rust nutzt Anti-Cheat: Mods auf Spielerseite sind nicht erlaubt. Plugins (uMod, Carbon) sind für Server und werden auf dem Server-PC installiert.",
+      "noSearch": "Für dieses Spiel gibt es keine Mod-Seite, die man vom Handy aus durchsuchen kann.",
+      "note": {
+        "bedrock": "Add-ons für Minecraft Bedrock (.mcpack / .mcaddon). Hier speicherst du sie im Projekt; am PC öffnet «Installieren» sie und Minecraft importiert sie. Am Handy öffnest du ein .mcpack mit Launcher Builder und es wird an Minecraft übergeben.",
+        "ark": "ARK: Survival Ascended installiert Mods über das eigene Menü (CurseForge). Hier speicherst du sie im Projekt, damit du sie am PC griffbereit hast.",
+        "terraria": "Terraria-Mods nutzen tModLoader. Hier speicherst du sie; am PC lädt der Builder sie herunter und legt sie in den tModLoader-Ordner.",
+        "tcg": "TCG Card Shop Simulator nutzt BepInEx. Hier speicherst du Mods (Thunderstore oder Nexus); am PC lädt der Builder sie herunter und bringt sie ins Spiel.",
+        "7dtd": "Mods für 7 Days to Die kommen in den Mods-Ordner des Spiels. Hier speicherst du sie; am PC lädt der Builder sie herunter und installiert sie.",
+        "hogwarts": "Mods für Hogwarts Legacy sind .pak-Dateien. Hier speicherst du sie; am PC lädt der Builder sie herunter und legt sie in den Ordner ~mods."
+      }
+    },
+    "kinds": { "mods": "Mods", "modpacks": "Modpacks", "resourcepacks": "Ressourcenpakete", "shaderpacks": "Shader", "maps": "Karten", "addons": "Add-ons", "skins": "Skins", "texturepacks": "Texturen", "scripts": "Skripte" },
+    "tpl": { "classic": "Klassisch", "cinematic": "Kino", "compact": "Kompakt", "community": "Community", "neon": "Neon", "pixel": "Retro-Pixel", "light": "Hell & minimal", "medieval": "Mittelalter", "glass": "Glas", "horror": "Horror", "survival": "Survival", "scifi": "Weltraum", "streamer": "Streamer" },
+    "explore": {
+      "title": "Entdecken", "game": "Spiel", "moreGames": "Weitere Spiele…", "source": "Quelle", "kind": "Art", "searchIn": "In {{game}} suchen",
+      "filters": "Filter", "favorites": "Favoriten {{count}}", "mcVersion": "Minecraft-Version", "all": "Alle", "sort": "Sortierung",
+      "sorts": { "downloads": "Meiste Downloads", "relevance": "Relevanteste", "updated": "Aktualisiert", "newest": "Neueste" },
+      "searching": "Suche…", "loadingMore": "Lädt mehr…", "noMore": "Keine weiteren", "none": "Keine Ergebnisse.", "noFavs": "Du hast hier noch keine Favoriten.",
+      "downloads": "{{n}} Downloads", "alreadyIn": "Schon in «{{name}}»", "alreadyInN": "Schon in {{count}} Launchern",
+      "otherSites": "Andere Seiten (nur Link):", "fav": "Favorit", "inFavs": "In Favoriten", "viewOn": "Auf {{site}} ansehen",
+      "addTo": "Hinzufügen zu…", "saveTo": "Speichern in…", "add": "Hinzufügen", "save": "Speichern", "already": "Schon drin",
+      "isIn": "Schon in diesem Launcher.", "isInFrom": "Schon drin (von {{source}}).", "ownFile": "Datei von deinem PC",
+      "wasThere": "War schon in diesem Launcher.", "added": "Hinzugefügt ({{file}}). Dein PC lädt es beim Testen herunter.",
+      "savedRef": "Im Projekt gespeichert. Dein PC lädt es herunter und bringt es ins Spiel.",
+      "noTargets": "Du hast keine {{game}}-Launcher. Erstelle einen mit «+».", "openOnPc": "Öffne ihn einmal im Builder auf deinem PC", "noVersion": "ohne Version",
+      "modpackTitle": "Modpacks werden am PC importiert",
+      "modpackPc": "Ein Modpack bringt eigene Version, Loader und Mods mit. Speichere es als Favorit und nutze im Builder auf deinem PC «Neues Projekt → Modpack importieren»."
+    },
+    "editor": {
+      "legacyTitle": "Öffne den Builder einmal auf deinem PC",
+      "legacyText": "Dann wird das ganze Projekt hochgeladen und du kannst hier Version, Mods, Stil, Menülayout und alles andere bearbeiten. Bis dahin kannst du das hier ändern:",
+      "name": "Name", "packVersion": "Pack-Version", "accent": "Hauptfarbe", "save": "Speichern", "saving": "Speichert…", "back": "Zurück",
+      "allSaved": "Alles gespeichert", "saved": "Gespeichert. Dein PC bekommt es, wenn du den Builder öffnest.",
+      "leave": "Du hast ungespeicherte Änderungen. Ohne Speichern verlassen?",
+      "data": "Daten", "dataHint": "Name, Pack-Version, Server", "windowTitle": "Fenstertitel", "server": "Server (optional)",
+      "discord": "Discord-Einladung (optional)", "discordPh": "Code von discord.gg/…",
+      "version": "Version", "versionHint": "Minecraft und Loader", "pickVersion": "Version wählen", "loaderVersion": "{{loader}}-Version", "recommended": "empfohlen",
+      "neoforgeOld": "NeoForge beginnt bei 1.20.1; nutze Forge für diese Version.", "fabricOld": "Fabric beginnt bei 1.14; nutze Forge für diese Version.",
+      "noVersions": "Die Versionsliste konnte nicht geladen werden.", "noLoaderVersions": "Die Loader-Versionen konnten nicht geladen werden.",
+      "versionWarn": "Wenn du die Version änderst, prüfe, ob deine Mods noch kompatibel sind.",
+      "ramMax": "Maximum: {{gb}}", "ramMin": "Minimum: {{gb}}", "ramRec_one": "Empfohlene nutzen ({{gb}} für {{count}} Mod)", "ramRec_other": "Empfohlene nutzen ({{gb}} für {{count}} Mods)",
+      "noneYet": "Noch keine {{kind}}.", "addFromModrinth": "+ Von Modrinth hinzufügen", "search": "{{kind}} suchen", "searchFor": "{{kind}} für {{mc}} suchen",
+      "pickVersionFirst": "Wähle zuerst die Minecraft-Version, um nur Kompatibles zu sehen.", "closeSearch": "Suche schließen",
+      "noGameMods": "Du hast für dieses Spiel noch keine Mods gespeichert.", "addInExplore": "Mehr in Entdecken: Spiel wählen, Mod öffnen und «Speichern» tippen.", "page": "Seite",
+      "media": "Bilder und Musik", "mediaHint": "Logo, Hintergrund, Maskottchen, Musik", "logo": "Logo", "background": "Hintergrund (Bild oder Video)", "icon": "Symbol", "mascot": "Maskottchen",
+      "onPc": "Am PC", "change": "Ändern", "pick": "Wählen", "music": "Musik ({{n}}/10)", "addSong": "Lied hinzufügen (MP3 oder OGG)", "volume": "Lautstärke: {{n}} %",
+      "autoplay": "Von selbst starten", "shuffle": "Zufällige Reihenfolge", "bgSound": "Ton des Hintergrundvideos",
+      "style": "Stil", "styleHint": "Vorlage, Farben und Schriften", "template": "Vorlage", "useTemplate": "Vorlage «{{name}}» verwenden? Das ändert Stil und Menülayout.",
+      "colMain": "Haupt", "colBg": "Hintergrund", "colCards": "Karten", "colText": "Text", "font": "Schrift", "titleFont": "Titelschrift", "corners": "Ecken",
+      "radius": { "square": "Eckig", "soft": "Weich", "round": "Rund" },
+      "blur": "Hintergrund-Unschärfe: {{n}}", "dim": "Hintergrund abdunkeln: {{n}} %", "cardOpacity": "Deckende Karten: {{n}} %",
+      "fx": { "glow": "Leuchten", "upper": "Titel in Großbuchstaben", "animations": "Animationen", "vignette": "Vignette", "neon": "Neon-Ränder", "glass": "Glas" },
+      "menu": "Menülayout", "menuHint": "Blöcke mit dem Finger verschieben",
+      "features": "Funktionen", "featuresHint": "Was der Spieler nutzen kann",
+      "feat": { "keybinds": "Tasten", "skin": "Skin", "ram": "RAM ändern", "options": "Spieloptionen", "variables": "Variablen" },
+      "playerQuality": "Spieler wählt die Qualität", "defaultQuality": "Standardqualität",
+      "tier": { "auto": "Automatisch", "low": "Niedrig", "medium": "Mittel", "high": "Hoch" },
+      "afterLaunch": "Beim Spielstart", "after": { "keep": "Launcher bleibt offen", "minimize": "Wird minimiert", "close": "Wird geschlossen" },
+      "pcOnly": "Testen, die .exe erstellen und Veröffentlichen geht im Builder auf deinem PC. Dort werden die Mods heruntergeladen, die du hier hinzufügst.",
+      "pcOnlyGame": "Mods herunterladen, ins Spiel bringen und spielen geht im Builder auf deinem PC."
+    },
+    "menu": {
+      "main": "Hauptbildschirm", "login": "Anmeldebildschirm", "noBg": "Kein Hintergrund: wähle einen unter «Bilder und Musik».",
+      "hint": "Tippe einen Block an, um ihn auszuwählen, und ziehe ihn mit dem Finger. Mit den Griffen änderst du die Größe."
+    },
+    "bg": {
+      "button": "Hintergrund: {{mode}} · ändern", "mode": "Wie der Hintergrund passt",
+      "fit": { "auto": "Automatisch", "fill": "Füllen", "contain": "Ganz" },
+      "hint": {
+        "auto": "Füllt den Bildschirm, wenn seine Form der des Bildes ähnelt; ist sie sehr anders (Hochformat-Monitor), wird das ganze Bild gezeigt. Nie gestreckt.",
+        "fill": "Deckt den ganzen Bildschirm ohne Strecken ab: schneidet Überstand ab und hält den wichtigen Punkt sichtbar.",
+        "contain": "Das ganze Bild ist sichtbar, ohne Zuschnitt; die Seiten werden mit demselben Bild unscharf gefüllt."
+      },
+      "focus": "Wichtiger Punkt", "focusHint": "Tippe oder ziehe den Finger über den Bildteil, der nicht abgeschnitten werden darf.",
+      "shapes": "So sieht es auf anderen Bildschirmen aus", "shape": { "pc": "PC", "tall": "Hochformat-Monitor", "half": "Halber Bildschirm" }
+    },
+    "cm": {
+      "title": "Community", "tab": { "approved": "Launcher", "mine": "Meine Einreichungen", "review": "Prüfen" },
+      "st": { "en_revision": "In Prüfung", "aprobado": "Freigegeben", "rechazado": "Abgelehnt", "oculto": "Versteckt" },
+      "send": "Launcher zur Prüfung senden", "noneApproved": "Noch keine freigegebenen Launcher.", "noneMine": "Du hast keine Launcher eingereicht.",
+      "mods_one": "{{count}} Mod", "mods_other": "{{count}} Mods", "rp_one": "{{count}} Ressourcenpaket", "rp_other": "{{count}} Ressourcenpakete", "shaders_one": "{{count}} Shader", "shaders_other": "{{count}} Shader",
+      "adminNotes": "Notizen des Admins", "fixResend": "Korrigieren und erneut senden", "resentWait": "Du hast es erneut gesendet: warte auf die neue Prüfung.", "noNote": "Keine Notiz.",
+      "getTitle": "So nutzt du ihn", "getText": "Öffne die Community im Builder auf deinem PC: Dort wird der ganze Launcher heruntergeladen.",
+      "report": "Melden", "reportWhy": "Was stimmt mit diesem Launcher nicht?", "sendReport": "Meldung senden", "reported": "Danke: Ein Admin prüft es.",
+      "sendTitle": "Zur Prüfung senden", "resendHint": "Korrigiere deinen Launcher, speichere ihn und sende ihn erneut. Er kommt wieder in die Prüfung.", "adminSaid": "Was der Admin gesagt hat:",
+      "openOnPc": "Öffne deine Launcher einmal im Builder auf deinem PC, um sie von hier zu senden.", "description": "Beschreibung", "descPh": "Worum geht es in deiner Serie?",
+      "tags": "Schlagwörter (mit Kommas getrennt)", "addPhotos": "Fotos hinzufügen ({{n}}/5)", "badPhoto": "«{{name}}»: nur PNG, JPG oder WebP bis 3 MB.", "maxPhotos": "Höchstens 5 Fotos.",
+      "photosReplace": "Die neuen Fotos ersetzen die alten.", "photosKeep_one": "Ohne neue Fotos bleibt das alte.", "photosKeep_other": "Ohne neue Fotos bleiben die {{count}} alten.",
+      "reviewNote": "Ein Admin prüft ihn, bevor er in der Community erscheint.", "sending": "Wird gesendet…", "resendBtn": "Erneut zur Prüfung senden",
+      "show": "Anzeigen", "nothing": "Hier ist nichts.", "resent": "Erneut gesendet", "sentOn": "Gesendet am {{date}}", "resentOn": "Erneut gesendet am {{date}}", "prevReviews": "Frühere Prüfungen",
+      "noteRequired": "Notiz für den Ersteller (Pflicht): was fehlt und was falsch ist", "noteOptional": "Notiz für den Ersteller (optional)", "notePh": "Z. B.: Die Beschreibung der Mods fehlt…",
+      "act": { "approve": "Freigeben", "reject": "Ablehnen", "hide": "Verstecken", "delete": "Löschen" },
+      "confirmDelete": "«{{name}}» und seine Fotos löschen?", "needNote": "Schreibe die Notiz für den Ersteller: was fehlt und was falsch ist.",
+      "reports": "Meldungen ({{n}})", "noReports": "Keine offenen Meldungen.", "resolved": "Erledigt"
+    },
+    "news": {
+      "title": "News", "noLaunchers": "Erstelle zuerst einen Launcher.", "titleField": "Titel", "body": "Text", "until": "Nicht mehr anzeigen ab (optional)",
+      "publish": "News veröffentlichen", "write": "News schreiben", "none": "Dieser Launcher hat noch keine News.", "hiddenTag": "versteckt",
+      "ended": "endete am {{date}}", "untilDate": "bis {{date}}", "edit": "Bearbeiten", "show": "Anzeigen", "hide": "Verstecken", "delete": "Löschen", "confirmDelete": "«{{title}}» löschen?"
+    },
+    "account": {
+      "title": "Konto", "language": "Sprache", "phoneLanguage": "Sprache des Handys",
+      "signIn": "Anmelden", "register": "Konto erstellen", "sameAccount": "Dasselbe Konto wie bei Launcher Builder auf deinem PC.",
+      "creatorName": "Erstellername", "email": "E-Mail", "password": "Passwort", "noAccount": "Kein Konto? Erstelle eins", "haveAccount": "Ich habe schon ein Konto",
+      "exploreFree": "Ohne Konto kannst du Entdecken nutzen.",
+      "nameRule": "Name: 3 bis 16 Buchstaben, Zahlen oder _.", "pwRule": "Passwort: 8 oder mehr Zeichen, mit Buchstaben und Zahlen.", "badLogin": "E-Mail oder Passwort falsch.",
+      "checkMail": "Prüfe deine E-Mails, um das Konto zu bestätigen, und melde dich dann an.", "admin": "Admin", "creator": "Ersteller",
+      "changePhoto": "Foto ändern", "addPhoto": "Foto hinzufügen", "removePhoto": "Foto entfernen", "photoType": "Das Foto muss PNG, JPG oder WebP sein.", "photoSize": "Das Foto ist größer als 2 MB.", "photoDone": "Foto aktualisiert.",
+      "saveName": "Name speichern", "saved": "Gespeichert.", "show": "Anzeigen", "hide": "Verbergen", "pendingTo": "Änderung zu {{email}} ausstehend", "verified": "Bestätigt", "notVerified": "Nicht bestätigt",
+      "resend": "Bestätigung erneut senden", "resent": "Wir haben die E-Mail erneut gesendet.", "security": "Sicherheit",
+      "pwCurrent": "Aktuelles Passwort", "pwNew": "Neues Passwort", "pwRepeat": "Neues wiederholen", "pwMismatch": "Die Passwörter stimmen nicht überein.", "pwWrong": "Das aktuelle Passwort ist falsch.",
+      "pwDone": "Fertig: Dein Passwort wurde geändert.", "pwChange": "Passwort ändern", "newEmail": "Neue E-Mail", "changeEmail": "E-Mail ändern", "mailSent": "Wir haben einen Link an {{email}} gesendet. Die Änderung gilt nach der Bestätigung.",
+      "devices": "Angemeldete Geräte", "thisPhone": "dieses Handy", "phone": "Handy", "othersConfirm": "Auf allen anderen Geräten abmelden? Dieses Handy bleibt angemeldet.",
+      "othersDone": "Fertig: Die anderen Geräte müssen sich neu anmelden.", "signOutOthers": "Andere abmelden", "signOut": "Auf diesem Handy abmelden",
+      "exportTitle": "Meine Daten exportieren: am PC", "exportText": "Im Builder: Einstellungen → Konto → Meine Daten exportieren.",
+      "deleteTitle": "Konto löschen", "deleteText": "Löscht dein Konto, deine Cloud-Projekte, News, Community-Einreichungen und dein Foto. Nicht rückgängig zu machen. Auf deinem PC gespeicherte Projekte werden nicht gelöscht.",
+      "deleteWord": "LÖSCHEN", "deleteType": "Gib {{word}} zur Bestätigung ein", "deleteConfirm": "Letzte Frage: Konto für immer löschen?", "deleteFail": "Das Konto konnte nicht gelöscht werden.", "deleteBtn": "Mein Konto für immer löschen"
+    },
+    "err": {
+      "noAnswer": "Keine Antwort ({{status}}). Prüfe deine Verbindung.", "cfLogin": "Melde dich an, um auf CurseForge zu suchen (Konto → Anmelden).",
+      "cfOff": "CurseForge ist auf dem Server noch nicht aktiviert.", "cfNoAnswer": "Keine Antwort von CurseForge.", "noFile": "Keine kompatible Datei vorhanden.",
+      "noVersion": "Keine Version für Minecraft {{mc}}.", "noVersionLoader": "Keine Version für Minecraft {{mc}} mit {{loader}}.",
+      "tooBig": "Die Datei ist größer als 25 MB. Lade sie vom PC hoch.", "login": "Melde dich zuerst an.", "badName": "Ungültiger Dateiname.", "modrinth": "Keine Verbindung zu Modrinth."
+    }
+  }
+}

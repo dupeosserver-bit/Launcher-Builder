@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Logo PROVISIONAL del Launcher Builder («LB» plano, colores de Concept). Para cambiarlo: reemplaza este archivo y corre `npm -w apps/builder run icon`. -->
+  <defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#7c3aed"/>
+  <stop offset="1" stop-color="#e11d48"/>
+  </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#g)"/>
+  <path fill="#fff" d="M58 66h28v96h44v28H58zM138 66h40c22 0 36 11 36 30 0 11-5 19-14 23 12 4 19 13 19 26 0 21-15 45-41 45h-40zm28 26v20h10c7 0 11-4 11-10s-4-10-11-10zm0 44v28h13c8 0 13-5 13-14s-5-14-13-14z"/></svg>

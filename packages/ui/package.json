@@ -1,0 +1,22 @@
+{
+  "name": "@lp/ui",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "peerDependencies": {
+    "react": "^18.3.1"
+  },
+  "dependencies": {
+    "@fontsource/bebas-neue": "5.3.0",
+    "@fontsource/cinzel": "5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/manrope": "5.3.0",
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/outfit": "5.3.0",
+    "@fontsource/poppins": "5.3.0",
+    "@fontsource/rubik": "5.3.0",
+    "@fontsource/silkscreen": "5.3.0",
+    "i18next": "^23.16.8",
+    "react-i18next": "^15.7.4"
+  }
+}

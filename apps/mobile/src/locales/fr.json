@@ -1,0 +1,145 @@
+{
+  "layout": {
+    "hint": "Touchez un élément et faites-le glisser du doigt où vous voulez. Vous pouvez ajouter des boutons, des textes, des images, des GIF, des vidéos, votre personnage, des panneaux et des séparateurs."
+  },
+  "m": {
+    "common": { "loading": "Chargement…", "remove": "Retirer", "cancel": "Annuler" },
+    "tab": { "menu": "Menu", "inicio": "Accueil", "explorar": "Explorer", "nuevo": "Nouveau launcher", "comunidad": "Communauté", "novedades": "Actus", "cuenta": "Compte" },
+    "home": {
+      "title": "Mes launchers", "synced": "Tout est synchronisé avec votre PC",
+      "empty": "Il n'y a pas encore de launchers dans votre compte. Sur le PC, ouvrez le Builder avec votre compte et vos projets apparaissent ici ; ou créez-en un avec «+».",
+      "editedPc": "modifié sur votre PC {{when}}", "editedPhone": "modifié sur le téléphone {{when}}"
+    },
+    "new": {
+      "title": "Nouveau launcher", "name": "Nom de votre série", "namePh": "Ma série", "game": "Jeu", "template": "Modèle",
+      "hint": "Il est enregistré dans votre compte et vous le voyez aussi dans le Builder de votre PC. Vous pourrez tout changer ensuite.", "create": "Créer", "creating": "Création…"
+    },
+    "games": {
+      "java": "Minecraft Java", "pcOnlyTitle": "Sur PC uniquement",
+      "pcOnly": "Sur le téléphone, vous parcourez les mods et les enregistrez dans votre projet. Les télécharger et les mettre dans le jeu se fait dans le Builder de votre PC.",
+      "anticheat": "Rust utilise un anti-triche : les mods côté joueur ne sont pas autorisés. Les plugins (uMod, Carbon) sont pour les serveurs et s'installent sur le PC du serveur.",
+      "noSearch": "Ce jeu n'a pas de site de mods consultable depuis le téléphone.",
+      "note": {
+        "bedrock": "Add-ons de Minecraft Bedrock (.mcpack / .mcaddon). Ici vous les enregistrez dans le projet ; sur le PC, «Installer» les ouvre et Minecraft les importe. Sur le téléphone, ouvrez un .mcpack avec Launcher Builder et il le transmet à Minecraft.",
+        "ark": "ARK: Survival Ascended installe les mods depuis son propre menu (CurseForge). Ici vous les enregistrez dans le projet pour les avoir sous la main sur le PC.",
+        "terraria": "Les mods de Terraria utilisent tModLoader. Ici vous les enregistrez ; sur le PC le Builder les télécharge et les place dans le dossier de tModLoader.",
+        "tcg": "TCG Card Shop Simulator utilise BepInEx. Ici vous enregistrez les mods (Thunderstore ou Nexus) ; sur le PC le Builder les télécharge et les met dans le jeu.",
+        "7dtd": "Les mods de 7 Days to Die vont dans le dossier Mods du jeu. Ici vous les enregistrez ; sur le PC le Builder les télécharge et les installe.",
+        "hogwarts": "Les mods de Hogwarts Legacy sont des fichiers .pak. Ici vous les enregistrez ; sur le PC le Builder les télécharge et les place dans le dossier ~mods."
+      }
+    },
+    "kinds": { "mods": "Mods", "modpacks": "Modpacks", "resourcepacks": "Packs de ressources", "shaderpacks": "Shaders", "maps": "Cartes", "addons": "Add-ons", "skins": "Skins", "texturepacks": "Textures", "scripts": "Scripts" },
+    "tpl": { "classic": "Classique", "cinematic": "Cinématique", "compact": "Compact", "community": "Communauté", "neon": "Néon", "pixel": "Pixel rétro", "light": "Minimaliste clair", "medieval": "Médiéval", "glass": "Verre", "horror": "Horreur", "survival": "Survie", "scifi": "Spatial", "streamer": "Streamer" },
+    "explore": {
+      "title": "Explorer", "game": "Jeu", "moreGames": "Plus de jeux…", "source": "Source", "kind": "Type", "searchIn": "Rechercher dans {{game}}",
+      "filters": "Filtres", "favorites": "Favoris {{count}}", "mcVersion": "Version de Minecraft", "all": "Toutes", "sort": "Tri",
+      "sorts": { "downloads": "Les plus téléchargés", "relevance": "Les plus pertinents", "updated": "Mis à jour", "newest": "Nouveaux" },
+      "searching": "Recherche…", "loadingMore": "Chargement…", "noMore": "Il n'y en a pas d'autres", "none": "Aucun résultat.", "noFavs": "Vous n'avez pas encore de favoris ici.",
+      "downloads": "{{n}} téléchargements", "alreadyIn": "Déjà dans «{{name}}»", "alreadyInN": "Déjà dans {{count}} launchers",
+      "otherSites": "Autres sites (lien seulement) :", "fav": "Favori", "inFavs": "Dans les favoris", "viewOn": "Voir sur {{site}}",
+      "addTo": "Ajouter à…", "saveTo": "Enregistrer dans…", "add": "Ajouter", "save": "Enregistrer", "already": "Déjà là",
+      "isIn": "Déjà dans ce launcher.", "isInFrom": "Déjà là (depuis {{source}}).", "ownFile": "fichier de votre PC",
+      "wasThere": "Il était déjà dans ce launcher.", "added": "Ajouté ({{file}}). Votre PC le télécharge au test.",
+      "savedRef": "Enregistré dans le projet. Votre PC le télécharge et le met dans le jeu.",
+      "noTargets": "Vous n'avez pas de launchers {{game}}. Créez-en un avec «+».", "openOnPc": "Ouvrez-le une fois dans le Builder de votre PC", "noVersion": "sans version",
+      "modpackTitle": "Les modpacks s'importent sur le PC",
+      "modpackPc": "Un modpack apporte sa propre version, son loader et ses mods. Ajoutez-le aux favoris et, dans le Builder de votre PC, utilisez «Nouveau projet → Importer un modpack»."
+    },
+    "editor": {
+      "legacyTitle": "Ouvrez le Builder sur votre PC une fois",
+      "legacyText": "Ainsi le projet complet est envoyé et vous pourrez modifier ici la version, les mods, le style, la disposition du menu et tout le reste. En attendant, vous pouvez changer ceci :",
+      "name": "Nom", "packVersion": "Version du pack", "accent": "Couleur principale", "save": "Enregistrer", "saving": "Enregistrement…", "back": "Retour",
+      "allSaved": "Tout est enregistré", "saved": "Enregistré. Votre PC le reçoit à l'ouverture du Builder.",
+      "leave": "Vous avez des modifications non enregistrées. Quitter sans enregistrer ?",
+      "data": "Infos", "dataHint": "Nom, version du pack, serveur", "windowTitle": "Titre de la fenêtre", "server": "Serveur (facultatif)",
+      "discord": "Invitation Discord (facultatif)", "discordPh": "code de discord.gg/…",
+      "version": "Version", "versionHint": "Minecraft et loader", "pickVersion": "Choisissez une version", "loaderVersion": "Version de {{loader}}", "recommended": "recommandée",
+      "neoforgeOld": "NeoForge commence à la 1.20.1 ; utilisez Forge pour cette version.", "fabricOld": "Fabric commence à la 1.14 ; utilisez Forge pour cette version.",
+      "noVersions": "Impossible de charger la liste des versions.", "noLoaderVersions": "Impossible de charger les versions du loader.",
+      "versionWarn": "Si vous changez de version, vérifiez que vos mods restent compatibles.",
+      "ramMax": "Maximum : {{gb}}", "ramMin": "Minimum : {{gb}}", "ramRec_one": "Utiliser la recommandée ({{gb}} pour {{count}} mod)", "ramRec_other": "Utiliser la recommandée ({{gb}} pour {{count}} mods)",
+      "noneYet": "Pas encore de {{kind}}.", "addFromModrinth": "+ Ajouter depuis Modrinth", "search": "Rechercher : {{kind}}", "searchFor": "Rechercher : {{kind}} pour {{mc}}",
+      "pickVersionFirst": "Choisissez d'abord la version de Minecraft pour ne voir que ce qui est compatible.", "closeSearch": "Fermer la recherche",
+      "noGameMods": "Vous n'avez pas encore enregistré de mods pour ce jeu.", "addInExplore": "Ajoutez-en dans Explorer : choisissez le jeu, ouvrez un mod et touchez «Enregistrer».", "page": "Page",
+      "media": "Images et musique", "mediaHint": "Logo, fond, mascotte, musique", "logo": "Logo", "background": "Fond (image ou vidéo)", "icon": "Icône", "mascot": "Mascotte",
+      "onPc": "Sur le PC", "change": "Changer", "pick": "Choisir", "music": "Musique ({{n}}/10)", "addSong": "Ajouter une chanson (MP3 ou OGG)", "volume": "Volume : {{n}} %",
+      "autoplay": "Démarrer toute seule", "shuffle": "Ordre aléatoire", "bgSound": "Son de la vidéo de fond",
+      "style": "Style", "styleHint": "Modèle, couleurs et polices", "template": "Modèle", "useTemplate": "Utiliser le modèle «{{name}}» ? Cela change le style et la disposition du menu.",
+      "colMain": "Principale", "colBg": "Fond", "colCards": "Cartes", "colText": "Texte", "font": "Police", "titleFont": "Police des titres", "corners": "Coins",
+      "radius": { "square": "Droits", "soft": "Doux", "round": "Arrondis" },
+      "blur": "Flou du fond : {{n}}", "dim": "Assombrir le fond : {{n}} %", "cardOpacity": "Cartes opaques : {{n}} %",
+      "fx": { "glow": "Lueur", "upper": "Titres en majuscules", "animations": "Animations", "vignette": "Vignette", "neon": "Bordures néon", "glass": "Verre" },
+      "menu": "Disposition du menu", "menuHint": "Déplacez les blocs du doigt",
+      "features": "Fonctions", "featuresHint": "Ce que le joueur peut utiliser",
+      "feat": { "keybinds": "Touches", "skin": "Skin", "ram": "Changer la RAM", "options": "Options du jeu", "variables": "Variables" },
+      "playerQuality": "Le joueur choisit la qualité", "defaultQuality": "Qualité par défaut",
+      "tier": { "auto": "Automatique", "low": "Basse", "medium": "Moyenne", "high": "Haute" },
+      "afterLaunch": "Au lancement du jeu", "after": { "keep": "Le launcher reste", "minimize": "Il se réduit", "close": "Il se ferme" },
+      "pcOnly": "Tester, créer le .exe et Publier se font dans le Builder de votre PC. Les mods ajoutés ici y sont téléchargés.",
+      "pcOnlyGame": "Télécharger les mods, les mettre dans le jeu et jouer se fait dans le Builder de votre PC."
+    },
+    "menu": {
+      "main": "Écran principal", "login": "Écran de connexion", "noBg": "Pas de fond : choisissez-en un dans «Images et musique».",
+      "hint": "Touchez un bloc pour le sélectionner et faites-le glisser du doigt. Les poignées changent sa taille."
+    },
+    "bg": {
+      "button": "Fond : {{mode}} · changer", "mode": "Comment le fond s'adapte",
+      "fit": { "auto": "Automatique", "fill": "Remplir", "contain": "Entière" },
+      "hint": {
+        "auto": "Remplit l'écran si sa forme ressemble à celle de l'image ; si elle est très différente (écran vertical), l'image s'affiche entière. Jamais étirée.",
+        "fill": "Couvre tout l'écran sans étirer : rogne ce qui dépasse et garde le point important visible.",
+        "contain": "L'image s'affiche entière, sans rognage ; les côtés sont remplis avec la même image floutée."
+      },
+      "focus": "Point important", "focusHint": "Touchez ou glissez le doigt sur la partie de l'image qui ne doit pas être coupée.",
+      "shapes": "Rendu sur d'autres écrans", "shape": { "pc": "PC", "tall": "Écran vertical", "half": "Demi-écran" }
+    },
+    "cm": {
+      "title": "Communauté", "tab": { "approved": "Launchers", "mine": "Mes envois", "review": "Modérer" },
+      "st": { "en_revision": "En révision", "aprobado": "Approuvé", "rechazado": "Refusé", "oculto": "Masqué" },
+      "send": "Envoyer un launcher en révision", "noneApproved": "Pas encore de launchers approuvés.", "noneMine": "Vous n'avez envoyé aucun launcher.",
+      "mods_one": "{{count}} mod", "mods_other": "{{count}} mods", "rp_one": "{{count}} pack de ressources", "rp_other": "{{count}} packs de ressources", "shaders_one": "{{count}} shader", "shaders_other": "{{count}} shaders",
+      "adminNotes": "Notes de l'administrateur", "fixResend": "Corriger et renvoyer", "resentWait": "Vous l'avez renvoyé : attendez la nouvelle révision.", "noNote": "Pas de note.",
+      "getTitle": "Pour l'utiliser", "getText": "Ouvrez la Communauté dans le Builder de votre PC : le launcher complet se télécharge de là.",
+      "report": "Signaler", "reportWhy": "Quel est le problème avec ce launcher ?", "sendReport": "Envoyer le signalement", "reported": "Merci : un administrateur va vérifier.",
+      "sendTitle": "Envoyer en révision", "resendHint": "Corrigez votre launcher, enregistrez-le et renvoyez-le. Il repasse en révision.", "adminSaid": "Ce qu'a dit l'administrateur :",
+      "openOnPc": "Ouvrez vos launchers une fois dans le Builder de votre PC pour pouvoir les envoyer d'ici.", "description": "Description", "descPh": "De quoi parle votre série ?",
+      "tags": "Étiquettes (séparées par des virgules)", "addPhotos": "Ajouter des photos ({{n}}/5)", "badPhoto": "«{{name}}» : seulement PNG, JPG ou WebP jusqu'à 3 Mo.", "maxPhotos": "5 photos maximum.",
+      "photosReplace": "Les nouvelles photos remplacent les anciennes.", "photosKeep_one": "Sans nouvelles photos, l'ancienne reste.", "photosKeep_other": "Sans nouvelles photos, les {{count}} anciennes restent.",
+      "reviewNote": "Un administrateur le vérifie avant qu'il apparaisse dans la Communauté.", "sending": "Envoi…", "resendBtn": "Renvoyer en révision",
+      "show": "Afficher", "nothing": "Rien ici.", "resent": "Renvoi", "sentOn": "Envoyé le {{date}}", "resentOn": "Renvoyé le {{date}}", "prevReviews": "Révisions précédentes",
+      "noteRequired": "Note pour le créateur (obligatoire) : ce qui manque et ce qui ne va pas", "noteOptional": "Note pour le créateur (facultatif)", "notePh": "Ex. : la description des mods manque…",
+      "act": { "approve": "Approuver", "reject": "Refuser", "hide": "Masquer", "delete": "Supprimer" },
+      "confirmDelete": "Supprimer «{{name}}» et ses photos ?", "needNote": "Écrivez la note pour le créateur : ce qui manque et ce qui ne va pas.",
+      "reports": "Signalements ({{n}})", "noReports": "Aucun signalement en attente.", "resolved": "Résolu"
+    },
+    "news": {
+      "title": "Actus", "noLaunchers": "Créez d'abord un launcher.", "titleField": "Titre", "body": "Texte", "until": "Ne plus afficher à partir du (facultatif)",
+      "publish": "Publier l'actu", "write": "Écrire une actu", "none": "Ce launcher n'a pas encore d'actus.", "hiddenTag": "masquée",
+      "ended": "terminée le {{date}}", "untilDate": "jusqu'au {{date}}", "edit": "Modifier", "show": "Afficher", "hide": "Masquer", "delete": "Supprimer", "confirmDelete": "Supprimer «{{title}}» ?"
+    },
+    "account": {
+      "title": "Compte", "language": "Langue", "phoneLanguage": "Celle du téléphone",
+      "signIn": "Se connecter", "register": "Créer un compte", "sameAccount": "Le même compte que Launcher Builder sur votre PC.",
+      "creatorName": "Nom de créateur", "email": "E-mail", "password": "Mot de passe", "noAccount": "Pas de compte ? Créez-en un", "haveAccount": "J'ai déjà un compte",
+      "exploreFree": "Sans compte, vous pouvez utiliser Explorer.",
+      "nameRule": "Nom : 3 à 16 lettres, chiffres ou _.", "pwRule": "Mot de passe : 8 caractères ou plus, avec lettres et chiffres.", "badLogin": "E-mail ou mot de passe incorrect.",
+      "checkMail": "Vérifiez vos e-mails pour confirmer le compte, puis connectez-vous.", "admin": "Administrateur", "creator": "Créateur",
+      "changePhoto": "Changer de photo", "addPhoto": "Ajouter une photo", "removePhoto": "Retirer la photo", "photoType": "La photo doit être en PNG, JPG ou WebP.", "photoSize": "La photo dépasse 2 Mo.", "photoDone": "Photo mise à jour.",
+      "saveName": "Enregistrer le nom", "saved": "Enregistré.", "show": "Afficher", "hide": "Masquer", "pendingTo": "changement en attente vers {{email}}", "verified": "Vérifié", "notVerified": "Non vérifié",
+      "resend": "Renvoyer la vérification", "resent": "Nous avons renvoyé l'e-mail.", "security": "Sécurité",
+      "pwCurrent": "Mot de passe actuel", "pwNew": "Nouveau mot de passe", "pwRepeat": "Répétez le nouveau", "pwMismatch": "Les mots de passe ne correspondent pas.", "pwWrong": "Le mot de passe actuel est incorrect.",
+      "pwDone": "C'est fait : votre mot de passe a changé.", "pwChange": "Changer le mot de passe", "newEmail": "Nouvel e-mail", "changeEmail": "Changer d'e-mail", "mailSent": "Nous avons envoyé un lien à {{email}}. Le changement se fait à la confirmation.",
+      "devices": "Appareils connectés", "thisPhone": "ce téléphone", "phone": "Téléphone", "othersConfirm": "Se déconnecter de tous les autres appareils ? Ce téléphone reste connecté.",
+      "othersDone": "C'est fait : les autres appareils devront se reconnecter.", "signOutOthers": "Déconnecter les autres", "signOut": "Se déconnecter sur ce téléphone",
+      "exportTitle": "Exporter mes données : sur le PC", "exportText": "Dans le Builder : Paramètres → Compte → Exporter mes données.",
+      "deleteTitle": "Supprimer le compte", "deleteText": "Supprime votre compte, vos projets dans le cloud, les actus, les envois à la Communauté et votre photo. Irréversible. Les projets enregistrés sur votre PC ne sont pas supprimés.",
+      "deleteWord": "SUPPRIMER", "deleteType": "Tapez {{word}} pour confirmer", "deleteConfirm": "Dernière question : supprimer votre compte pour toujours ?", "deleteFail": "Impossible de supprimer le compte.", "deleteBtn": "Supprimer mon compte pour toujours"
+    },
+    "err": {
+      "noAnswer": "Pas de réponse ({{status}}). Vérifiez votre connexion.", "cfLogin": "Connectez-vous pour chercher sur CurseForge (Compte → Se connecter).",
+      "cfOff": "CurseForge n'est pas encore activé sur le serveur.", "cfNoAnswer": "Pas de réponse de CurseForge.", "noFile": "Aucun fichier compatible.",
+      "noVersion": "Aucune version pour Minecraft {{mc}}.", "noVersionLoader": "Aucune version pour Minecraft {{mc}} avec {{loader}}.",
+      "tooBig": "Le fichier dépasse 25 Mo. Envoyez-le depuis le PC.", "login": "Connectez-vous d'abord.", "badName": "Nom de fichier invalide.", "modrinth": "Pas de connexion à Modrinth."
+    }
+  }
+}

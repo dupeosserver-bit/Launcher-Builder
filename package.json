@@ -1,0 +1,14 @@
+{
+  "name": "launcher-builder",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm -w packages/core run test && npm -w apps/builder run test",
+    "typecheck": "npm -w packages/core run typecheck && npm -w apps/builder run typecheck && npm -w apps/launcher run typecheck && npm -w apps/mobile run typecheck",
+    "build": "npm -w apps/builder run build"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,221 @@
+{
+  "common": {
+    "back": "Retour",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "remove": "Supprimer",
+    "close": "Fermer",
+    "done": "Terminé"
+  },
+  "home": {
+    "login": "Se connecter avec Microsoft",
+    "hello": "Salut, {{name}}",
+    "play": "JOUER",
+    "preparing": "Préparation…",
+    "quality": "Qualité",
+    "choose": "Choisir…",
+    "tierLow": "Basse (PC modeste)",
+    "tierMedium": "Moyenne",
+    "tierHigh": "Haute (PC puissant)",
+    "keys": "Touches",
+    "options": "Options",
+    "skin": "Changer de skin",
+    "logout": "Se déconnecter",
+    "settings": "Paramètres",
+    "openFolder": "Ouvrir le dossier {{folder}}",
+    "openLogs": "Ouvrir le dossier des logs",
+    "news": "Actualités",
+    "srvOnline": "En ligne",
+    "srvOffline": "Hors ligne"
+  },
+  "stages": {
+    "update": "Mise à jour du pack",
+    "java": "Installation de Java",
+    "minecraft": "Téléchargement de Minecraft",
+    "loader": "Installation du loader",
+    "files": "Téléchargement des fichiers",
+    "options": "Application des réglages"
+  },
+  "errors": {
+    "loginFirst": "Connectez-vous d’abord.",
+    "manual": "Certains fichiers doivent être téléchargés à la main et déposés dans leur dossier.",
+    "crash": "Le jeu s’est fermé au démarrage.",
+    "update": "Mise à jour impossible ({{reason}}) ; la version installée est utilisée.",
+    "needMicrosoft": "Vous avez besoin d’un compte Microsoft.",
+    "skinInvalid": "The skin must be a 64x64 or 64x32 PNG (max 1 MB).",
+    "skinUrl": "The link is not valid (it must start with http:// or https://).",
+    "skinDownload": "Could not download the image from the link."
+  },
+  "options": {
+    "title": "Options du jeu",
+    "keysTitle": "Touches",
+    "hint": "Minecraft {{mc}} · les changements sont enregistrés immédiatement et visibles à l’ouverture du jeu.",
+    "varsHint": "Vos propres variables : elles s’ajoutent à celles du créateur du pack."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "account": "Compte du launcher",
+    "accountHint": "Votre compte sans premium (nom, e-mail et mot de passe). Il sera synchronisé dans le cloud à l’avenir.",
+    "manageAccount": "Gérer le compte",
+    "ram": "Mémoire RAM",
+    "ramHint": "La RAM utilisée par le jeu (votre PC a {{gb}} Go ; 2 Go restent pour le système).",
+    "afterLaunch": "Au lancement du jeu",
+    "afterDefault": "Comme le créateur ({{what}})",
+    "after": {
+      "minimize": "Réduire le launcher",
+      "close": "Fermer le launcher",
+      "keep": "Le laisser ouvert"
+    }
+  },
+  "account": {
+    "title": "Compte",
+    "login": "Se connecter",
+    "register": "S’inscrire",
+    "logout": "Se déconnecter",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "password2": "Répétez le mot de passe",
+    "loggedAs": "Connecté en tant que {{name}} ({{email}})",
+    "mockWarning": "Mode test : il n’y a pas encore de serveur de comptes. Les comptes sont stockés uniquement sur ce PC (hachés, jamais le mot de passe en clair) ; ils seront synchronisés dans le cloud plus tard.",
+    "msHint": "Ce compte est indépendant de votre compte Microsoft/Minecraft.",
+    "rules": {
+      "length": "Au moins 8 caractères",
+      "letter": "Au moins une lettre",
+      "number": "Au moins un chiffre"
+    },
+    "errors": {
+      "email": "Saisissez un e-mail valide.",
+      "weak": "Le mot de passe ne respecte pas les règles.",
+      "exists": "Un compte existe déjà avec cet e-mail.",
+      "credentials": "E-mail ou mot de passe incorrect.",
+      "mismatch": "Les mots de passe ne correspondent pas.",
+      "username": "Le nom doit comporter de 3 à 16 lettres, chiffres ou _ .",
+      "notConfigured": "Les comptes de ce launcher ne sont pas encore disponibles. Le créateur de ce launcher doit finir de le configurer."
+    },
+    "username": "Nom de joueur"
+  },
+  "login": {
+    "premium": "Compte premium",
+    "premiumHint": "Connectez-vous avec le compte Microsoft qui possède Minecraft. Il est mémorisé, vous n’aurez pas à recommencer.",
+    "offline": "Sans premium",
+    "offlineHint": "Créez un compte avec votre nom de joueur, e-mail et mot de passe (ou connectez-vous). Vous jouerez en mode hors ligne avec ce nom.",
+    "offlineBadge": "sans premium",
+    "premiumOff": "La connexion Microsoft n’est pas encore disponible. Le créateur de ce launcher doit finir de le configurer.",
+    "keep": "Rester connecté",
+    "noPremium": "Sans premium",
+    "withAccount": "Se connecter",
+    "language": "Langue",
+    "discordMembers": "{{n}} membres sur Discord",
+    "minimize": "Réduire",
+    "closeWin": "Fermer"
+  },
+  "skin": {
+    "title": "Skin",
+    "hint": "Upload a 64x64 (or 64x32) PNG or paste a direct link to the image.",
+    "classic": "Classic (wide arms)",
+    "slim": "Slim (thin arms)",
+    "file": "Upload PNG file…",
+    "fromUrl": "Use link",
+    "uploading": "Changing skin…",
+    "done": "Skin changed! You will see it next time you join the game.",
+    "offline": "Changing your skin is only available with a premium Microsoft account. Non-premium accounts have no skin on Mojang servers."
+  },
+  "sound": {
+    "title": "Son",
+    "mute": "Couper le son",
+    "unmute": "Activer le son",
+    "volume": "Volume",
+    "muteAll": "Couper la musique et les vidéos"
+  },
+  "params": {
+    "title": "Paramètres",
+    "autosave": "Enregistré automatiquement",
+    "close": "Fermer",
+    "tab": {
+      "game": "Jeu",
+      "keys": "Touches",
+      "launcher": "Launcher",
+      "account": "Compte",
+      "sound": "Son",
+      "diag": "Diagnostic"
+    },
+    "sub": {
+      "game": "Qualité, mémoire et fenêtre de Minecraft.",
+      "keys": "Touches du jeu et des mods.",
+      "launcher": "Langue et ce que fait le launcher à l’ouverture du jeu.",
+      "account": "Ton profil et ton skin.",
+      "sound": "Musique et vidéos du launcher.",
+      "diag": "Le temps d’ouverture du launcher et les infos de ton PC pour demander de l’aide."
+    },
+    "performance": "Performances",
+    "ram": "Mémoire allouée",
+    "ramHint": "Réservée à Minecraft, sur les {{gb}} Go de ton PC.",
+    "window": "Taille de la fenêtre",
+    "windowHint": "Taille de la fenêtre du jeu au lancement.",
+    "windowAuto": "Par défaut du jeu",
+    "fullscreen": "Plein écran",
+    "gameOptions": "Options du jeu",
+    "advanced": "Avancé",
+    "jvm": "Arguments JVM",
+    "jvmHint": "Pour joueurs avancés : une erreur ici peut empêcher le jeu de démarrer.",
+    "keepHint": "Désactivé, fermer le launcher te déconnecte.",
+    "premium": "Compte Microsoft (premium)",
+    "offline": "Compte du launcher (sans premium)",
+    "drag": "Glisse pour faire tourner",
+    "timeline": "Chronologie du démarrage",
+    "total": "Total : {{ms}} ms",
+    "step": {
+      "main": "Lancer le programme",
+      "ready": "Préparer Electron",
+      "pack": "Lire le pack",
+      "window": "Créer la fenêtre",
+      "loaded": "Charger l’interface",
+      "ui": "Afficher le launcher"
+    },
+    "system": "Ton PC",
+    "sys": {
+      "os": "Système",
+      "arch": "Architecture",
+      "cpu": "Processeur",
+      "cores": "Cœurs",
+      "ram": "Mémoire",
+      "mc": "Minecraft",
+      "pack": "Pack"
+    },
+    "copy": "Copier le rapport",
+    "copied": "Copié",
+    "reportHint": "Le rapport ne contient que ces temps et infos du PC : ni nom, ni e-mail, ni fichiers. Colle-le là où tu demandes de l’aide.",
+    "ramLocked": "Le créateur de la série a fixé la mémoire pour que le pack fonctionne bien.",
+    "ramRange": "Recommandée par le créateur : {{rec}} Go. Tu peux descendre à {{min}} Go ou monter à {{max}} Go (ton PC a {{total}} Go ; 2 Go restent au système).",
+    "ramRec": "Recommandée par le créateur",
+    "ramMin": "Minimum du créateur (impossible de descendre)"
+  },
+  "update": {
+    "checking": "Recherche de mises à jour…",
+    "updating": "Mise à jour vers la v{{v}}",
+    "done": "Mis à jour vers la v{{v}}",
+    "failed": "Mise à jour impossible ; tu peux jouer à la v{{v}}",
+    "retry": "Réessayer",
+    "close": "Fermer l’avis",
+    "why": {
+      "dns": "Serveur de mises à jour introuvable (vérifie ta connexion ou ton DNS)",
+      "down": "Le serveur de mises à jour ne répond pas",
+      "timeout": "Le serveur a mis trop de temps à répondre",
+      "bad": "Le serveur a répondu autre chose qu’une mise à jour",
+      "cert": "Le certificat du serveur n’est pas valide",
+      "signature": "La mise à jour n'est pas signée par le créateur de ce launcher : rien n'a été installé."
+    }
+  },
+  "lowEnd": {
+    "title": "PC avec graphismes basiques",
+    "toggle": "Mode Bas pour graphismes basiques (plus de FPS)",
+    "notice": "Nous avons détecté un PC avec des graphismes basiques ; le mode Bas est utilisé. Vous pouvez le changer dans les Paramètres.",
+    "detected": "Votre carte graphique ({{gpu}}) est basique : graphismes rapides, distance réduite et sans les resource packs lourds.",
+    "notDetected": "Votre carte graphique : {{gpu}}. Activez-le si le jeu est lent.",
+    "hint": "Graphismes rapides, distance réduite et sans les resource packs lourds. Activez-le si le jeu est lent."
+  },
+  "cleanInstall": {
+    "notice": "Cette version a été réinstallée de zéro. Tes mondes, captures et schematics sont toujours là ; le reste est dans le dossier «game.antes-…»."
+  }
+}

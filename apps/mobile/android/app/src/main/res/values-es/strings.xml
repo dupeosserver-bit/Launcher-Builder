@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="minecraft_no_instalado">Minecraft no está instalado. Elige otra app para abrir el add-on.</string>
+    <string name="minecraft_error_archivo">No se pudo leer el archivo del add-on.</string>
+    <string name="minecraft_no_es_addon">Launcher Builder solo abre add-ons de Minecraft (.mcpack, .mcaddon, .mcworld).</string>
+    <string name="minecraft_pasando">Pasando el add-on a Minecraft…</string>
+</resources>

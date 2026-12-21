@@ -1,0 +1,221 @@
+{
+  "common": {
+    "back": "返回",
+    "cancel": "取消",
+    "save": "保存",
+    "remove": "删除",
+    "close": "关闭",
+    "done": "完成"
+  },
+  "home": {
+    "login": "使用 Microsoft 登录",
+    "hello": "你好，{{name}}",
+    "play": "开始游戏",
+    "preparing": "准备中…",
+    "quality": "画质",
+    "choose": "请选择…",
+    "tierLow": "低（普通电脑）",
+    "tierMedium": "中",
+    "tierHigh": "高（高性能电脑）",
+    "keys": "按键",
+    "options": "选项",
+    "skin": "更换皮肤",
+    "logout": "退出登录",
+    "settings": "设置",
+    "openFolder": "打开 {{folder}} 文件夹",
+    "openLogs": "打开日志文件夹",
+    "news": "动态",
+    "srvOnline": "在线",
+    "srvOffline": "离线"
+  },
+  "stages": {
+    "update": "正在更新整合包",
+    "java": "正在安装 Java",
+    "minecraft": "正在下载 Minecraft",
+    "loader": "正在安装加载器",
+    "files": "正在下载文件",
+    "options": "正在应用设置"
+  },
+  "errors": {
+    "loginFirst": "请先登录。",
+    "manual": "部分文件需要手动下载并放入对应文件夹。",
+    "crash": "游戏在启动时关闭了。",
+    "update": "无法更新（{{reason}}）；将使用已安装的版本。",
+    "needMicrosoft": "你需要一个 Microsoft 账户。",
+    "skinInvalid": "The skin must be a 64x64 or 64x32 PNG (max 1 MB).",
+    "skinUrl": "The link is not valid (it must start with http:// or https://).",
+    "skinDownload": "Could not download the image from the link."
+  },
+  "options": {
+    "title": "游戏选项",
+    "keysTitle": "按键",
+    "hint": "Minecraft {{mc}} · 更改会立即保存，打开游戏时生效。",
+    "varsHint": "你自己的变量：会追加到整合包作者设置的变量之后。"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "account": "启动器账户",
+    "accountHint": "你的非正版账户（名字、邮箱和密码）。将来会同步到云端。",
+    "manageAccount": "管理账户",
+    "ram": "内存",
+    "ramHint": "游戏使用的内存（你的电脑有 {{gb}} GB；保留 2 GB 给系统）。",
+    "afterLaunch": "游戏启动时",
+    "afterDefault": "按创建者设置（{{what}}）",
+    "after": {
+      "minimize": "最小化启动器",
+      "close": "关闭启动器",
+      "keep": "保持打开"
+    }
+  },
+  "account": {
+    "title": "账户",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出登录",
+    "email": "邮箱",
+    "password": "密码",
+    "password2": "再次输入密码",
+    "loggedAs": "已登录：{{name}}（{{email}}）",
+    "mockWarning": "测试模式：尚无账户服务器。账户仅保存在此电脑上（已哈希，绝不保存明文密码）；以后会同步到云端。",
+    "msHint": "此账户与你的 Microsoft/Minecraft 账户无关。",
+    "rules": {
+      "length": "至少 8 个字符",
+      "letter": "至少一个字母",
+      "number": "至少一个数字"
+    },
+    "errors": {
+      "email": "请输入有效的邮箱。",
+      "weak": "密码不符合要求。",
+      "exists": "该邮箱已注册。",
+      "credentials": "邮箱或密码错误。",
+      "mismatch": "两次输入的密码不一致。",
+      "username": "名字须为 3–16 个字母、数字或 _ 。",
+      "notConfigured": "此启动器的账户暂时不可用。此启动器的作者需要完成设置。"
+    },
+    "username": "玩家名"
+  },
+  "login": {
+    "premium": "正版账户",
+    "premiumHint": "使用拥有 Minecraft 的 Microsoft 账户登录。会被记住，之后无需再次登录。",
+    "offline": "非正版",
+    "offlineHint": "用玩家名、邮箱和密码创建账户（或登录）。你将以该名字在离线模式下游戏。",
+    "offlineBadge": "非正版",
+    "premiumOff": "暂时无法使用 Microsoft 登录。此启动器的作者需要完成设置。",
+    "keep": "保持登录",
+    "noPremium": "非正版",
+    "withAccount": "登录",
+    "language": "语言",
+    "discordMembers": "Discord 上有 {{n}} 名成员",
+    "minimize": "最小化",
+    "closeWin": "关闭"
+  },
+  "skin": {
+    "title": "Skin",
+    "hint": "Upload a 64x64 (or 64x32) PNG or paste a direct link to the image.",
+    "classic": "Classic (wide arms)",
+    "slim": "Slim (thin arms)",
+    "file": "Upload PNG file…",
+    "fromUrl": "Use link",
+    "uploading": "Changing skin…",
+    "done": "Skin changed! You will see it next time you join the game.",
+    "offline": "Changing your skin is only available with a premium Microsoft account. Non-premium accounts have no skin on Mojang servers."
+  },
+  "sound": {
+    "title": "声音",
+    "mute": "静音",
+    "unmute": "取消静音",
+    "volume": "音量",
+    "muteAll": "静音音乐和视频"
+  },
+  "params": {
+    "title": "参数",
+    "autosave": "自动保存",
+    "close": "关闭",
+    "tab": {
+      "game": "游戏",
+      "keys": "按键",
+      "launcher": "启动器",
+      "account": "账户",
+      "sound": "声音",
+      "diag": "诊断"
+    },
+    "sub": {
+      "game": "Minecraft 的画质、内存和窗口。",
+      "keys": "游戏和模组的按键。",
+      "launcher": "语言以及打开游戏时启动器的行为。",
+      "account": "你的资料和皮肤。",
+      "sound": "启动器的音乐和视频。",
+      "diag": "启动器打开所需时间和电脑信息，便于求助。"
+    },
+    "performance": "性能",
+    "ram": "分配的内存",
+    "ramHint": "为 Minecraft 预留，电脑共 {{gb}} GB。",
+    "window": "窗口大小",
+    "windowHint": "游戏启动时的窗口大小。",
+    "windowAuto": "游戏默认",
+    "fullscreen": "全屏",
+    "gameOptions": "游戏选项",
+    "advanced": "高级",
+    "jvm": "JVM 参数",
+    "jvmHint": "仅限高级玩家：这里出错可能导致游戏无法启动。",
+    "keepHint": "关闭后，关闭启动器时会退出登录。",
+    "premium": "Microsoft 账户（正版）",
+    "offline": "启动器账户（非正版）",
+    "drag": "拖动旋转",
+    "timeline": "启动时间线",
+    "total": "总计：{{ms}} 毫秒",
+    "step": {
+      "main": "启动程序",
+      "ready": "准备 Electron",
+      "pack": "读取整合包",
+      "window": "创建窗口",
+      "loaded": "加载界面",
+      "ui": "显示启动器"
+    },
+    "system": "你的电脑",
+    "sys": {
+      "os": "系统",
+      "arch": "架构",
+      "cpu": "处理器",
+      "cores": "核心",
+      "ram": "内存",
+      "mc": "Minecraft",
+      "pack": "整合包"
+    },
+    "copy": "复制报告",
+    "copied": "已复制",
+    "reportHint": "报告只包含这些时间和电脑信息：没有名字、邮箱或文件。",
+    "ramLocked": "系列作者固定了内存，以保证整合包运行良好。",
+    "ramRange": "作者推荐：{{rec}} GB。可降到 {{min}} GB 或升到 {{max}} GB（你的电脑有 {{total}} GB，留 2 GB 给系统）。",
+    "ramRec": "作者推荐",
+    "ramMin": "作者设定的最低值（不能更低）"
+  },
+  "update": {
+    "checking": "正在检查更新…",
+    "updating": "正在更新到 v{{v}}",
+    "done": "已更新到 v{{v}}",
+    "failed": "无法更新；你可以继续玩 v{{v}}",
+    "retry": "重试",
+    "close": "关闭提示",
+    "why": {
+      "dns": "找不到更新服务器（请检查网络或 DNS）",
+      "down": "更新服务器无响应",
+      "timeout": "服务器响应超时",
+      "bad": "服务器返回的不是更新",
+      "cert": "服务器证书无效",
+      "signature": "此更新没有此启动器作者的签名：未安装任何内容。"
+    }
+  },
+  "lowEnd": {
+    "title": "基础显卡电脑",
+    "toggle": "基础显卡使用低画质模式（更高帧数）",
+    "notice": "检测到电脑显卡较弱，已使用低画质模式。可在设置中更改。",
+    "detected": "你的显卡（{{gpu}}）较弱：使用快速画质、较短视距，并关闭较重的资源包。",
+    "notDetected": "你的显卡：{{gpu}}。游戏卡顿时可开启。",
+    "hint": "快速画质、较短视距，并关闭较重的资源包。游戏卡顿时可开启。"
+  },
+  "cleanInstall": {
+    "notice": "此版本已全新安装。你的世界、截图和 schematics 都还在；其余内容保存在「game.antes-…」文件夹中。"
+  }
+}

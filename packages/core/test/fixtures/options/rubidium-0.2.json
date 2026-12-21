@@ -1,0 +1,4 @@
+{
+  "quality": { "cloud_quality": "FAST", "weather_quality": "DEFAULT", "leaves_quality": "FANCY", "enable_vignette": true, "enable_clouds": false },
+  "advanced": { "use_entity_culling": true }
+}

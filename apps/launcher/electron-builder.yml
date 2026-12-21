@@ -1,0 +1,12 @@
+appId: lp.launcher.template
+electronVersion: 45.3.2
+# Sin módulos nativos; evita que electron-builder ejecute "npm install --production" en el workspace
+npmRebuild: false
+productName: Launcher
+directories: { output: dist }
+files: ["out/**/*"]
+win: { target: portable }
+# unpackDirName: true = cada arranque se desempaca en su propia carpeta ($PLUGINSDIR). Sin esto todos los launchers
+# exportados comparten %TEMP%\<id fijo> y abrir uno dos veces borraba la carpeta del primero mientras se instalaba.
+# (En electron-builder 24, false NO sirve: vuelve a poner el id fijo.)
+portable: { artifactName: launcher-template.exe, unpackDirName: true }

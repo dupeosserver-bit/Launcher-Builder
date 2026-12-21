@@ -1,0 +1,30 @@
+{
+  "name": "@lp/mobile",
+  "version": "0.2.37",
+  "private": true,
+  "description": "Launcher Builder para Android (Capacitor): crear y editar launchers en el celular; sin descargar ni jugar.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "sincronizar": "vite build && cap sync android",
+    "apk": "cd android && gradlew assembleRelease",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.3",
+    "@capacitor/core": "6.2.3",
+    "@lp/core": "*",
+    "@lp/ui": "*",
+    "@supabase/supabase-js": "^2.118.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.3",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0"
+  }
+}

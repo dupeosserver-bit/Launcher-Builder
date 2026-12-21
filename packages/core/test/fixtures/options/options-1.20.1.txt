@@ -1,0 +1,8 @@
+version:3465
+graphicsMode:0
+renderClouds:"false"
+particles:2
+maxFps:60
+enableVsync:true
+entityShadows:false
+simulationDistance:6

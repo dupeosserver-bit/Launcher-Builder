@@ -1,0 +1,18 @@
+# systemd (sin Docker): copiar a /etc/systemd/system/launcher-updates.service
+[Unit]
+Description=Servidor de actualizaciones de launchers (Launcher Builder)
+After=network.target
+
+[Service]
+User=updates
+WorkingDirectory=/opt/launcher-updates
+ExecStart=/usr/bin/node /opt/launcher-updates/server.mjs
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/launcher-updates/data
+
+[Install]
+WantedBy=multi-user.target

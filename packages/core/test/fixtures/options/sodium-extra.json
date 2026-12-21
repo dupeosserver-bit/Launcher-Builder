@@ -1,0 +1,4 @@
+{
+  "particle_settings": { "particles": false, "rain_splash": true },
+  "extra_settings": { "cloud_height": 192, "show_fps": false }
+}

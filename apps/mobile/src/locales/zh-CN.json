@@ -1,0 +1,145 @@
+{
+  "layout": {
+    "hint": "点按一个元素，用手指拖到任意位置。可以添加按钮、文字、图片、GIF、视频、你的角色、面板和分隔线。"
+  },
+  "m": {
+    "common": { "loading": "加载中…", "remove": "移除", "cancel": "取消" },
+    "tab": { "menu": "菜单", "inicio": "首页", "explorar": "探索", "nuevo": "新建启动器", "comunidad": "社区", "novedades": "动态", "cuenta": "账号" },
+    "home": {
+      "title": "我的启动器", "synced": "已与电脑同步",
+      "empty": "你的账号里还没有启动器。在电脑上用你的账号打开 Builder，项目就会出现在这里；或者用「+」新建一个。",
+      "editedPc": "{{when}}在电脑上编辑", "editedPhone": "{{when}}在手机上编辑"
+    },
+    "new": {
+      "title": "新建启动器", "name": "系列名称", "namePh": "我的系列", "game": "游戏", "template": "模板",
+      "hint": "保存在你的账号中，电脑上的 Builder 里也能看到。之后可以随时修改。", "create": "创建", "creating": "创建中…"
+    },
+    "games": {
+      "java": "Minecraft Java 版", "pcOnlyTitle": "仅限电脑",
+      "pcOnly": "在手机上可以浏览模组并保存到项目。下载模组并放进游戏，需要在电脑上的 Builder 中完成。",
+      "anticheat": "Rust 有反作弊：不允许玩家端模组。插件（uMod、Carbon）用于服务器，需安装在服务器电脑上。",
+      "noSearch": "这个游戏没有可以在手机上搜索的模组网站。",
+      "note": {
+        "bedrock": "Minecraft 基岩版附加包（.mcpack / .mcaddon）。在这里保存到项目；在电脑上点「安装」会打开它们并由 Minecraft 导入。在手机上，用 Launcher Builder 打开 .mcpack，它会转交给 Minecraft。",
+        "ark": "ARK: Survival Ascended 在游戏自带的菜单（CurseForge）里安装模组。在这里保存到项目，方便在电脑上使用。",
+        "terraria": "Terraria 模组使用 tModLoader。在这里保存；电脑上的 Builder 会下载并放进 tModLoader 文件夹。",
+        "tcg": "TCG Card Shop Simulator 使用 BepInEx。在这里保存模组（Thunderstore 或 Nexus）；电脑上的 Builder 会下载并放进游戏。",
+        "7dtd": "7 Days to Die 的模组放在游戏的 Mods 文件夹。在这里保存；电脑上的 Builder 会下载并安装。",
+        "hogwarts": "Hogwarts Legacy 的模组是 .pak 文件。在这里保存；电脑上的 Builder 会下载并放进 ~mods 文件夹。"
+      }
+    },
+    "kinds": { "mods": "模组", "modpacks": "整合包", "resourcepacks": "资源包", "shaderpacks": "光影", "maps": "地图", "addons": "附加包", "skins": "皮肤", "texturepacks": "材质包", "scripts": "脚本" },
+    "tpl": { "classic": "经典", "cinematic": "电影感", "compact": "紧凑", "community": "社区", "neon": "霓虹", "pixel": "复古像素", "light": "浅色极简", "medieval": "中世纪", "glass": "玻璃", "horror": "恐怖", "survival": "生存", "scifi": "太空", "streamer": "主播" },
+    "explore": {
+      "title": "探索", "game": "游戏", "moreGames": "更多游戏…", "source": "来源", "kind": "类型", "searchIn": "在 {{game}} 中搜索",
+      "filters": "筛选", "favorites": "收藏 {{count}}", "mcVersion": "Minecraft 版本", "all": "全部", "sort": "排序",
+      "sorts": { "downloads": "下载最多", "relevance": "最相关", "updated": "最近更新", "newest": "最新" },
+      "searching": "搜索中…", "loadingMore": "加载更多…", "noMore": "没有更多了", "none": "没有结果。", "noFavs": "这里还没有收藏。",
+      "downloads": "{{n}} 次下载", "alreadyIn": "已在「{{name}}」中", "alreadyInN": "已在 {{count}} 个启动器中",
+      "otherSites": "其他网站（仅链接）：", "fav": "收藏", "inFavs": "已收藏", "viewOn": "在 {{site}} 查看",
+      "addTo": "添加到…", "saveTo": "保存到…", "add": "添加", "save": "保存", "already": "已添加",
+      "isIn": "已在这个启动器中。", "isInFrom": "已添加（来自 {{source}}）。", "ownFile": "你电脑上的文件",
+      "wasThere": "它已经在这个启动器里了。", "added": "已添加（{{file}}）。电脑在测试时会下载。",
+      "savedRef": "已保存到项目。电脑会下载并放进游戏。",
+      "noTargets": "你没有 {{game}} 的启动器。用「+」新建一个。", "openOnPc": "请先在电脑上的 Builder 中打开一次", "noVersion": "无版本",
+      "modpackTitle": "整合包需在电脑上导入",
+      "modpackPc": "整合包自带版本、加载器和模组。先收藏，然后在电脑上的 Builder 中使用「新建项目 → 导入整合包」。"
+    },
+    "editor": {
+      "legacyTitle": "请在电脑上打开一次 Builder",
+      "legacyText": "这样会上传完整项目，之后就能在这里编辑版本、模组、样式、菜单布局等全部内容。现在可以先修改这些：",
+      "name": "名称", "packVersion": "整合包版本", "accent": "主色", "save": "保存", "saving": "保存中…", "back": "返回",
+      "allSaved": "已全部保存", "saved": "已保存。打开 Builder 时电脑会收到。",
+      "leave": "有未保存的更改。不保存就离开？",
+      "data": "资料", "dataHint": "名称、整合包版本、服务器", "windowTitle": "窗口标题", "server": "服务器（可选）",
+      "discord": "Discord 邀请（可选）", "discordPh": "discord.gg/ 后面的代码",
+      "version": "版本", "versionHint": "Minecraft 和加载器", "pickVersion": "选择版本", "loaderVersion": "{{loader}} 版本", "recommended": "推荐",
+      "neoforgeOld": "NeoForge 从 1.20.1 开始；这个版本请用 Forge。", "fabricOld": "Fabric 从 1.14 开始；这个版本请用 Forge。",
+      "noVersions": "无法加载版本列表。", "noLoaderVersions": "无法加载加载器版本。",
+      "versionWarn": "更改版本后，请检查模组是否仍然兼容。",
+      "ramMax": "最大：{{gb}}", "ramMin": "最小：{{gb}}", "ramRec_other": "使用推荐值（{{count}} 个模组用 {{gb}}）",
+      "noneYet": "还没有{{kind}}。", "addFromModrinth": "+ 从 Modrinth 添加", "search": "搜索{{kind}}", "searchFor": "搜索适用于 {{mc}} 的{{kind}}",
+      "pickVersionFirst": "先选择 Minecraft 版本，只显示兼容的内容。", "closeSearch": "关闭搜索",
+      "noGameMods": "你还没有为这个游戏保存模组。", "addInExplore": "在「探索」中添加：选择游戏，打开模组，点「保存」。", "page": "页面",
+      "media": "图片和音乐", "mediaHint": "标志、背景、吉祥物、音乐", "logo": "标志", "background": "背景（图片或视频）", "icon": "图标", "mascot": "吉祥物",
+      "onPc": "在电脑上", "change": "更换", "pick": "选择", "music": "音乐（{{n}}/10）", "addSong": "添加歌曲（MP3 或 OGG）", "volume": "音量：{{n}}%",
+      "autoplay": "自动播放", "shuffle": "随机顺序", "bgSound": "背景视频声音",
+      "style": "样式", "styleHint": "模板、颜色和字体", "template": "模板", "useTemplate": "使用「{{name}}」模板？会改变样式和菜单布局。",
+      "colMain": "主色", "colBg": "背景", "colCards": "卡片", "colText": "文字", "font": "字体", "titleFont": "标题字体", "corners": "圆角",
+      "radius": { "square": "直角", "soft": "柔和", "round": "圆润" },
+      "blur": "背景模糊：{{n}}", "dim": "背景变暗：{{n}}%", "cardOpacity": "卡片不透明度：{{n}}%",
+      "fx": { "glow": "光晕", "upper": "标题大写", "animations": "动画", "vignette": "暗角", "neon": "霓虹边框", "glass": "玻璃" },
+      "menu": "菜单布局", "menuHint": "用手指移动方块",
+      "features": "功能", "featuresHint": "玩家可以使用的内容",
+      "feat": { "keybinds": "按键", "skin": "皮肤", "ram": "更改内存", "options": "游戏选项", "variables": "变量" },
+      "playerQuality": "玩家可选画质", "defaultQuality": "默认画质",
+      "tier": { "auto": "自动", "low": "低", "medium": "中", "high": "高" },
+      "afterLaunch": "打开游戏时", "after": { "keep": "启动器保留", "minimize": "最小化", "close": "关闭" },
+      "pcOnly": "测试、生成 .exe 和发布需要在电脑上的 Builder 中完成。你在这里添加的模组会在那里下载。",
+      "pcOnlyGame": "下载模组、放进游戏和开始游戏，需要在电脑上的 Builder 中完成。"
+    },
+    "menu": {
+      "main": "主界面", "login": "登录界面", "noBg": "没有背景：在「图片和音乐」中选择一个。",
+      "hint": "点按方块选中它，再用手指拖动。拖动控制点可以改变大小。"
+    },
+    "bg": {
+      "button": "背景：{{mode}} · 更改", "mode": "背景如何适配",
+      "fit": { "auto": "自动", "fill": "填满", "contain": "完整" },
+      "hint": {
+        "auto": "屏幕形状与图片相近时填满屏幕；差别很大（竖屏显示器）时显示完整图片。绝不拉伸。",
+        "fill": "填满整个屏幕且不拉伸：裁掉多余部分，并保留重点区域。",
+        "contain": "显示完整图片，不裁剪；两侧用同一张图片的模糊效果填充。"
+      },
+      "focus": "重点区域", "focusHint": "点按或用手指拖过图片中不能被裁掉的部分。",
+      "shapes": "在其他屏幕上的效果", "shape": { "pc": "电脑", "tall": "竖屏显示器", "half": "半屏" }
+    },
+    "cm": {
+      "title": "社区", "tab": { "approved": "启动器", "mine": "我的投稿", "review": "审核" },
+      "st": { "en_revision": "审核中", "aprobado": "已通过", "rechazado": "已拒绝", "oculto": "已隐藏" },
+      "send": "提交启动器审核", "noneApproved": "还没有通过审核的启动器。", "noneMine": "你还没有投稿。",
+      "mods_other": "{{count}} 个模组", "rp_other": "{{count}} 个资源包", "shaders_other": "{{count}} 个光影",
+      "adminNotes": "管理员备注", "fixResend": "修改后重新提交", "resentWait": "已重新提交：请等待新的审核。", "noNote": "无备注。",
+      "getTitle": "如何使用", "getText": "在电脑上的 Builder 中打开社区：从那里下载完整的启动器。",
+      "report": "举报", "reportWhy": "这个启动器有什么问题？", "sendReport": "提交举报", "reported": "谢谢：管理员会进行审核。",
+      "sendTitle": "提交审核", "resendHint": "修改启动器并保存，然后再次提交。它会重新进入审核。", "adminSaid": "管理员说：",
+      "openOnPc": "请先在电脑上的 Builder 中打开一次你的启动器，才能从这里提交。", "description": "描述", "descPh": "你的系列讲的是什么？",
+      "tags": "标签（用逗号分隔）", "addPhotos": "添加照片（{{n}}/5）", "badPhoto": "「{{name}}」：只支持 3 MB 以内的 PNG、JPG 或 WebP。", "maxPhotos": "最多 5 张照片。",
+      "photosReplace": "新照片会替换旧照片。", "photosKeep_other": "如果不添加新照片，会保留之前的 {{count}} 张。",
+      "reviewNote": "管理员审核后才会出现在社区中。", "sending": "提交中…", "resendBtn": "重新提交审核",
+      "show": "显示", "nothing": "这里什么都没有。", "resent": "重新提交", "sentOn": "提交于 {{date}}", "resentOn": "重新提交于 {{date}}", "prevReviews": "以往审核",
+      "noteRequired": "给作者的备注（必填）：缺少什么、哪里有问题", "noteOptional": "给作者的备注（可选）", "notePh": "例如：缺少模组说明…",
+      "act": { "approve": "通过", "reject": "拒绝", "hide": "隐藏", "delete": "删除" },
+      "confirmDelete": "删除「{{name}}」及其照片？", "needNote": "请写给作者的备注：缺少什么、哪里有问题。",
+      "reports": "举报（{{n}}）", "noReports": "没有待处理的举报。", "resolved": "已处理"
+    },
+    "news": {
+      "title": "动态", "noLaunchers": "请先创建一个启动器。", "titleField": "标题", "body": "正文", "until": "停止显示日期（可选）",
+      "publish": "发布动态", "write": "写动态", "none": "这个启动器还没有动态。", "hiddenTag": "已隐藏",
+      "ended": "已于 {{date}} 结束", "untilDate": "截止 {{date}}", "edit": "编辑", "show": "显示", "hide": "隐藏", "delete": "删除", "confirmDelete": "删除「{{title}}」？"
+    },
+    "account": {
+      "title": "账号", "language": "语言", "phoneLanguage": "跟随手机",
+      "signIn": "登录", "register": "创建账号", "sameAccount": "与电脑上 Launcher Builder 使用同一个账号。",
+      "creatorName": "作者名", "email": "邮箱", "password": "密码", "noAccount": "没有账号？立即创建", "haveAccount": "我已有账号",
+      "exploreFree": "不登录也可以使用「探索」。",
+      "nameRule": "名称：3 到 16 个字母、数字或 _。", "pwRule": "密码：至少 8 个字符，包含字母和数字。", "badLogin": "邮箱或密码错误。",
+      "checkMail": "请查收邮件确认账号，然后登录。", "admin": "管理员", "creator": "作者",
+      "changePhoto": "更换头像", "addPhoto": "设置头像", "removePhoto": "移除头像", "photoType": "头像必须是 PNG、JPG 或 WebP。", "photoSize": "头像超过 2 MB。", "photoDone": "头像已更新。",
+      "saveName": "保存名称", "saved": "已保存。", "show": "显示", "hide": "隐藏", "pendingTo": "待更改为 {{email}}", "verified": "已验证", "notVerified": "未验证",
+      "resend": "重新发送验证", "resent": "已重新发送邮件。", "security": "安全",
+      "pwCurrent": "当前密码", "pwNew": "新密码", "pwRepeat": "再次输入新密码", "pwMismatch": "两次密码不一致。", "pwWrong": "当前密码不正确。",
+      "pwDone": "完成：密码已更改。", "pwChange": "更改密码", "newEmail": "新邮箱", "changeEmail": "更改邮箱", "mailSent": "已向 {{email}} 发送链接。确认后才会更改。",
+      "devices": "已登录的设备", "thisPhone": "这台手机", "phone": "手机", "othersConfirm": "在其他所有设备上退出登录？这台手机保持登录。",
+      "othersDone": "完成：其他设备需要重新登录。", "signOutOthers": "退出其他设备", "signOut": "在这台手机上退出",
+      "exportTitle": "导出我的数据：在电脑上", "exportText": "在 Builder 中：设置 → 账号 → 导出我的数据。",
+      "deleteTitle": "删除账号", "deleteText": "会删除你的账号、云端项目、动态、社区投稿和头像。无法撤销。电脑上保存的项目不会被删除。",
+      "deleteWord": "删除", "deleteType": "输入「{{word}}」以确认", "deleteConfirm": "最后确认：永久删除你的账号？", "deleteFail": "无法删除账号。", "deleteBtn": "永久删除我的账号"
+    },
+    "err": {
+      "noAnswer": "没有响应（{{status}}）。请检查网络连接。", "cfLogin": "请登录后再搜索 CurseForge（账号 → 登录）。",
+      "cfOff": "服务器上还没有启用 CurseForge。", "cfNoAnswer": "CurseForge 没有响应。", "noFile": "没有兼容的文件。",
+      "noVersion": "没有适用于 Minecraft {{mc}} 的版本。", "noVersionLoader": "没有适用于 Minecraft {{mc}} + {{loader}} 的版本。",
+      "tooBig": "文件超过 25 MB。请从电脑上传。", "login": "请先登录。", "badName": "文件名无效。", "modrinth": "无法连接 Modrinth。"
+    }
+  }
+}

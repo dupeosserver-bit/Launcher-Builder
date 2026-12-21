@@ -1,0 +1,5 @@
+{
+  "quality": { "weather_quality": "FAST", "leaves_quality": "FAST", "enable_vignette": true },
+  "performance": { "chunk_builder_threads": 0, "use_entity_culling": true },
+  "notifications": { "hide_donation_button": false }
+}
