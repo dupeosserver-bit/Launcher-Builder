@@ -23,9 +23,11 @@ label.check { flex-direction: row; align-items: center; gap: 8px; }
 .nav { margin-top: auto; display: flex; gap: 8px; justify-content: flex-end; padding-top: 16px; }
 .row { display: flex; gap: 8px; }
 .row.wrap { flex-wrap: wrap; align-items: center; } .row.center { justify-content: center; margin-top: 10px; }
-.errors { background: var(--err-bg); border: 1px solid var(--err-border); padding: 8px 12px; border-radius: var(--radius); }
+/* 0.2.39: display:block — en un <small> (en línea) el recuadro se dibujaba por línea y se encimaba con lo de alrededor. */
+.errors { display: block; background: var(--err-bg); border: 1px solid var(--err-border); padding: 8px 12px; border-radius: var(--radius); }
+small.errors, small.notice { margin-top: 10px; }
 .warn-box { background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: var(--radius); padding: 8px 12px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.notice { background: var(--ok-bg); border: 1px solid var(--ok-border); padding: 8px 12px; border-radius: var(--radius); }
+.notice { display: block; background: var(--ok-bg); border: 1px solid var(--ok-border); padding: 8px 12px; border-radius: var(--radius); }
 .confirm { background: var(--warn-bg); border: 1px solid var(--warn-border); padding: 10px 14px; border-radius: var(--radius); margin: 8px 0; }
 .drop { border: 2px dashed var(--border); border-radius: 14px; padding: 24px; text-align: center; margin-bottom: 12px; color: var(--muted); }
 .drop.over { border-color: var(--accent); color: var(--text); }
